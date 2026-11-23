@@ -62,6 +62,12 @@ I contribute to the research community through area chair service and peer revie
 | International Conference on Learning Representations (ICLR)               |             2026, 2027 |
 | IEEE International Conference on Vehicular Electronics and Safety (ICVES) |                   2024 |
 
+### Journal Reviewer
+
+| Journal                                          | Year |
+| ------------------------------------------------ | ---: |
+| Transactions on Machine Learning Research (TMLR) | 2026 |
+
 ### Science Fair Judging
 
 | Event                                           |    Year(s) |
