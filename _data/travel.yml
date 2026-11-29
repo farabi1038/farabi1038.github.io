@@ -14,7 +14,7 @@ states:
   - { name: Alabama, code: AL, visited: false }
   - { name: Alaska, code: AK, visited: false }
   - { name: Arizona, code: AZ, visited: true }
-  - { name: Arkansas, code: AR, visited: false }
+  - { name: Arkansas, code: AR, visited: true }
   - { name: California, code: CA, visited: true }
   - { name: Colorado, code: CO, visited: true }
   - { name: Connecticut, code: CT, visited: true }
