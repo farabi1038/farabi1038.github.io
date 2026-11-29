@@ -19,9 +19,9 @@ states:
   - { name: Colorado, code: CO, visited: true }
   - { name: Connecticut, code: CT, visited: true }
   - { name: Delaware, code: DE, visited: true }
-  - { name: Florida, code: FL, visited: false }
+  - { name: Florida, code: FL, visited: true }
   - { name: Georgia, code: GA, visited: false }
-  - { name: Hawaii, code: HI, visited: false }
+  - { name: Hawaii, code: HI, visited: true }
   - { name: Idaho, code: ID, visited: true }
   - { name: Illinois, code: IL, visited: true }
   - { name: Indiana, code: IN, visited: true }
@@ -68,7 +68,7 @@ national_parks:
   - { name: Arches, states: [Utah], lat: 38.68, lon: -109.57, visited: true }
   - { name: Badlands, states: [South Dakota], lat: 43.75, lon: -102.5, visited: false }
   - { name: Big Bend, states: [Texas], lat: 29.25, lon: -103.25, visited: true }
-  - { name: Biscayne, states: [Florida], lat: 25.65, lon: -80.08, visited: false }
+  - { name: Biscayne, states: [Florida], lat: 25.65, lon: -80.08, visited: true }
   - { name: Black Canyon of the Gunnison, states: [Colorado], lat: 38.57, lon: -107.72, visited: true }
   - { name: Bryce Canyon, states: [Utah], lat: 37.57, lon: -112.18, visited: true }
   - { name: Canyonlands, states: [Utah], lat: 38.2, lon: -109.93, visited: false }
@@ -82,7 +82,7 @@ national_parks:
   - { name: Death Valley, states: [California, Nevada], lat: 36.24, lon: -116.82, visited: true }
   - { name: Denali, states: [Alaska], lat: 63.33, lon: -150.5, visited: false }
   - { name: Dry Tortugas, states: [Florida], lat: 24.63, lon: -82.87, visited: false }
-  - { name: Everglades, states: [Florida], lat: 25.32, lon: -80.93, visited: false }
+  - { name: Everglades, states: [Florida], lat: 25.32, lon: -80.93, visited: true }
   - { name: Gates of the Arctic, states: [Alaska], lat: 67.78, lon: -153.3, visited: false }
   - { name: Gateway Arch, states: [Missouri], lat: 38.63, lon: -90.19, visited: true }
   - { name: Glacier, states: [Montana], lat: 48.8, lon: -114.0, visited: true }
