@@ -100,9 +100,8 @@ Working on agentic bot systems.
 
 **Continual Calibration: Stale Conformal Thresholds Fail Under Lifelong LLM Fine-Tuning** (with Sanjeda Akter)
 
-**BioARC: Biology-Guided Adaptive Recursion with Conformal Risk Control** (with Tirtho)
-
-**Nonequilibrium Policy Gradients** (with Sanjeda Akter)
+**Policy Gradients as Nonequilibrium Monte Carlo: A Fluctuation-Dissipation Theory of Prompted Generation** (with Sanjeda Akter)  
+[DOI: 10.13140/RG.2.2.17235.21285](https://doi.org/10.13140/RG.2.2.17235.21285)
 
 **The Cost of Adaptivity: Matching Lower Bounds Across Learning Problems** (with Adria Binte Habib)
 
