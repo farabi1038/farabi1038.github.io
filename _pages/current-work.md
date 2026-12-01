@@ -14,92 +14,134 @@ Working on agentic bot systems.
 
 ---
 
-### Under Submission at ICLR 2027
+### Under Review at ICLR 2027
 
-**Exclusivity Without Marginal Loss: A Coupled-Rounding Primitive and Full-LP Obstruction for Chromatic Correlation Clustering** (with Sanjeda Akter, Anuj Sharma)
+**Certification Frontiers for Gaussian LoRA: Independent Priors, Posterior Risk, and Prediction-Preserving Balancing** (with Joyanta Jyoti Mondal)
 
-**Topology-Aware State Abstraction with Tangle Cores for Markov Decision Processes** (with Sanjeda Akter, Anuj Sharma)
+**Statistical Rank Transport for Efficient Conformal Recalibration After Model Updates** (with Sanjeda Akter)
 
-**Continual Calibration: Coverage Can Collapse Before Accuracy in Lifelong LLM Fine-Tuning** (with Sanjeda Akter, Anuj Sharma)
+**Uniform Ensembles under Dependence: Calibration and Protected Replacement** (with Sanjeda Akter)
 
-**Audit-Certified Conformal Routing for Reliable Hybrid Training** (with Sanjeda Akter, Anuj Sharma)
+**Topology-Aware State Abstraction with Tangle Cores for Markov Decision Processes** (with Sanjeda Akter)
 
-**Concentration-Scaled Grassmannian Routing for Controllable Mixture-of-Experts** (with Sanjeda Akter, Anuj Sharma)  
+**Certify the Event: Target Geometry and Measurement Depth** (with Fariya Afrin)
+
+**What Intervention Loss Certifies: Sharp Bounds for Factor Separation** (with Fariya Afrin)
+
+**Selection-Safe Conformal Early Exit: Distribution-Free Coverage under Adaptive Depth** (with Adria Binte Habib)
+
+**Curvature as Decoder State for Strongly Convex Unlearning: Exactness above the Shared-State Threshold** (with Abu Sa-Adat Mohamed Moon-Im Al Ahsan, Md Najmus Swaqeeb)
+
+**BlockFAMQ: Realized-Residual Curvature for Complete-Checkpoint Mamba Quantization** (with Md Najmus Swaqeeb, Abu Sa-Adat Mohamed Moon-Im Al Ahsan)
+
+**Concentration-Scaled Grassmannian Routing for Controllable Mixture-of-Experts** (with Sanjeda Akter)  
 [arXiv:2602.17798](https://arxiv.org/abs/2602.17798)
 
-**Auditing Near-Optimal Policies Can Be Exponentially Hard: Conditional Query Lower Bounds via Occupancy Rashomon Capacity** (with Sanjeda Akter, Anuj Sharma)
+**When Occupancy Multiplicity Makes Auditing Hard: A Conditional Query Lower Bound** (with Sanjeda Akter)
+
+**Route-Conditioned Prediction Extrapolation: Dependent-Data Directions, Persistence, and Certification** (with Sanjeda Akter)
+
+**CODS: Iterative Bellman-Residual Data Selection for Reusable Offline Reinforcement Learning** (with Sanjeda Akter, Abu Sa-Adat Mohamed Moon-Im Al Ahsan, Md Najmus Swaqeeb)
+
+**Before Answering: Evidence Sufficiency under Size-Matched Memory Construction** (with Joyanta Jyoti Mondal, Md Shifatul Ahsan Apurba, Mridul Banik, Md Masud Al Mahmud)
+
+---
+
+### Under Review at ACL Rolling Review (October 2026 Cycle)
+
+**Opportunity Is Not Realizability: Selection-Valid Diagnostics for Multi-LLM Routing** (with Abu Sa-Adat Mohamed Moon-Im Al Ahsan, Md Najmus Swaqeeb)
+
+**Spectral-Guided Diffusion: Accelerating Inference via Static Spectral Layer Scheduling** (with Abu Sa-Adat Mohamed Moon-Im Al Ahsan, Md Najmus Swaqeeb, Sanjeda Akter)
+
+**Calibrated Speculative Decoding: A General Risk-Control Wrapper for Speculative Policies** (with Md Najmus Swaqeeb, Abu Sa-Adat Mohamed Moon-Im Al Ahsan, Sanjeda Akter)
+
+**Private Faithfulness Certification for RAG: Fixed-Horizon and Sequential Calibration** (with Sanjeda Akter)
+
+**Accuracy Gaps Warn but Do Not Certify: Auditing Cross-Domain Recalibration of LLM Judges** (with Fariya Afrin)
+
+**CS-WCP: Finite-Sample Robust Conformal Prediction for LLM-Judge Traffic Shifts** (with Fariya Afrin, Sanjeda Akter)
+
+**ProxyMix: Shared Replay Control for Continual Instruction Tuning** (with Fariya Afrin)
+
+**From Spectral Saliency to Finite Deletion: Evaluating Selective Language Model Edits** (with Joyanta Jyoti Mondal)
+
+**Candidate-Label Saliency for Efficient Conformal Pruning of Text Classifiers** (with Joyanta Jyoti Mondal, Adria Binte Habib)
+
+**Spectral Tail Interventions in Decoder-Only Language Models: Sensitivity Beyond Perturbation Size** (with Sanjeda Akter, Md Najmus Swaqeeb, Abu Sa-Adat Mohamed Moon-Im Al Ahsan)
+
+**Anytime-Valid Lift Monitoring from Reused Logits** (with Sanjeda Akter)  
+[arXiv:2510.06478](https://arxiv.org/abs/2510.06478)
+
+**When Is Language-Model Advice Worth Buying? A Matched-Budget Study of Predictive Gating in Reinforcement Learning** (with Md Najmus Swaqeeb, Abu Sa-Adat Mohamed Moon-Im Al Ahsan, Joyanta Jyoti Mondal)
 
 ---
 
 ### Planned for ICML 2027
 
-**Minimax Round Complexity of Distributed Offline Dynamic Programming: Discounted Locality, Bit-Radius Tradeoffs, and Gossip Baselines** (solo)
+**Auditing Reinforcement Learning Explanations: Quantifier Frontiers, Strategy Representation, and Verifiable Islands** (with Md Najmus Swaqeeb, Joyanta Jyoti Mondal)
 
----
+**PairCert-RLSVI: Residual-Certified Actions for Low-Rank Randomized Value Iteration** (with Abu Sa-Adat Mohamed Moon-Im Al Ahsan, Joyanta Jyoti Mondal)
 
-### Under Review at AAAI 2027
+**Margin-Based Generalization of Voting Classifiers under Graph-Mixing Dependence** (with Adria Binte Habib, Joyanta Jyoti Mondal)
 
-**Tight Online-to-PAC Conversion under Graph-Mixing Dependence** (with Sanjeda Akter, Anuj Sharma)
+**One-Step Accuracy Is Not Enough: Planning-Geometry-Preserving Compression of State-Space World Models** (with Adria Binte Habib)
 
-**Margin Certificates for Voting Classifiers under Mixing Dependence** (with A. B. Habib)
+**Minimax Round Complexity of Distributed Offline Dynamic Programming: Discounted Locality, Bit–Radius Tradeoffs, and Gossip Baselines** (solo)
 
-**The Cost of Adaptivity: Matching Lower Bounds Across Learning Problems** (with A. B. Habib)
+**The Cost of Separate Representation Learning under Partial Observability** (with Sanjeda Akter)
 
-**Discrepancy-Rounded Fair Bandits with Static and Time-Varying Exposure Floors** (with Joyanta J. Mondal)
+**Spectral Filtering and Overcomplete Modes for Pair-Free Predictive Alignment** (with Sanjeda Akter)
 
-**Sub-Quadratic Bisimulation Metrics via Approximate Nearest Neighbors: A Coverage-Augmented Approximation Guarantee** (with Joyanta J. Mondal)
+**When Can Prefixes Compile LoRA? Exact Resource-Capped Tests for Frozen Attention** (with Joyanta Jyoti Mondal)
 
-**Certified Predictive Value-of-Advice Gating for Cost-Aware Language-Model Guidance in Reinforcement Learning** (with M. N. Swaqeeb, Abu Sa-Adat Mohamed Moon-Im Al Ahsan)
+**One-Step Curvature Probes Miss the Fitting Operator: Retained Capacity and Terminal Null-Space Correction for Continual Learning** (with Abu Sa-Adat Mohamed Moon-Im Al Ahsan, Md Najmus Swaqeeb)
 
-**Auditing Reinforcement Learning Explanations: Quantifier Frontiers, Strategy Representation, and Verifiable Islands** (with Abu Sa-Adat Mohamed Moon-Im Al Ahsan, M. N. Swaqeeb)
+**Exclusivity Without Marginal Loss: A Coupled-Rounding Primitive and Full-LP Obstruction for Chromatic Correlation Clustering** (with Sanjeda Akter)
 
-**Finite Constant Frontiers and Auditable Regret Certificates for Average-Reward Reinforcement Learning** (with Abu Sa-Adat Mohamed Moon-Im Al Ahsan, M. N. Swaqeeb)
+**Continual Calibration: Stale Conformal Thresholds Fail Under Lifelong LLM Fine-Tuning** (with Sanjeda Akter)
 
-**Adversary-Aligned Error Propagation for Robust Reinforcement Learning under Function Approximation** (with M. N. Swaqeeb, Abu Sa-Adat Mohamed Moon-Im Al Ahsan)
+**BioARC: Biology-Guided Adaptive Recursion with Conformal Risk Control** (with Tirtho)
 
----
+**Nonequilibrium Policy Gradients** (with Sanjeda Akter)
 
-### Planned for / Under Review at NAACL 2027 (ACL Rolling Review, August 2026 Cycle)
+**The Cost of Adaptivity: Matching Lower Bounds Across Learning Problems** (with Adria Binte Habib)
 
-**Dynamic Proxy-Mixing: Transferring Replay Controllers from Small to Large Models for Continual Instruction Tuning** (with Fariya Afrin, Anuj Sharma)
+**Discrepancy-Rounded Fair Bandits with Static and Time-Varying Exposure Floors** (with Joyanta Jyoti Mondal, Anuj Sharma)
 
-**Calibration-Preserving Pruning: Compression as a Reliability Contract** (with A. B. Habib, Anuj Sharma)
+**Sub-Quadratic Bisimulation Metrics via Approximate Nearest Neighbors: Coverage-Augmented Guarantees and Computable Two-Sided Certificates** (with Joyanta Jyoti Mondal)
 
-**Spectral-Guided Diffusion: Accelerating Inference via Static Spectral Layer Scheduling** (with Abu Sa-Adat Mohamed Moon-Im Al Ahsan, Anuj Sharma)
+**Finite Constant Frontiers and Auditable Regret Certificates for Average-Reward Reinforcement Learning** (with Abu Sa-Adat Mohamed Moon-Im Al Ahsan, Md Najmus Swaqeeb)
 
-**Accuracy Gaps Warn but Do Not Certify: Cross-Domain Recalibration of LLM Judges** (with Fariya Afrin)
-
-**The Accuracy Gap Stratifies Recalibration: When Post-Hoc Calibration of LLM Judges Helps, and When It Backfires** (with Fariya Afrin)
-
-**Evaluator Ensembles Under Reward Hacking: Covariance Geometry and Finite-Search Guarantees** (with Fariya Afrin)
-
-**Spectral Tail Interventions in Language Models: Reasoning-Sensitive Weight Structure from Controlled Surgery** (with Sanjeda Akter, M. N. Swaqeeb, Abu Sa-Adat Mohamed Moon-Im Al Ahsan, Anuj Sharma)
-
-**CODS: Iterative Bellman-Residual Data Selection for Reusable Offline Reinforcement Learning** (with Sanjeda Akter, Abu Sa-Adat Mohamed Moon-Im Al Ahsan, M. N. Swaqeeb, Anuj Sharma)
-
-**BLADE: Distilled LLM Regularization for Calibrated Knowledge Graph Completion** (with R. B. Tamanna, A. El Karaky, Sanjeda Akter, Anuj Sharma)
-
-**Anytime-Valid Skeleton-Relative Lift Certificates for LLM Generation Stopping** (with Sanjeda Akter, Anuj Sharma)  
-[arXiv:2510.06478](https://arxiv.org/abs/2510.06478)
-
-**Stateful CARS: Exact Adaptive Sampling for Policy-Constrained LLM Agents** (with M. N. Swaqeeb, Abu Sa-Adat Mohamed Moon-Im Al Ahsan)
-
-**Private Anytime Selective-Risk Certification for Federated Retrieval-Augmented Generation: Guarantees and Empirical Limits** (with Sanjeda Akter, Anuj Sharma)
-
-**Opportunity Is Not Realizability: Selection-Valid Diagnostics for Multi-LLM Routing** (with Abu Sa-Adat Mohamed Moon-Im Al Ahsan, M. N. Swaqeeb)
+**Adversary-Aligned Error Propagation for Robust Reinforcement Learning under Function Approximation** (with Md Najmus Swaqeeb, Abu Sa-Adat Mohamed Moon-Im Al Ahsan)
 
 ---
 
 ### Planned for ACL 2027
 
-**Quality-Diversity Stress Tests for Process Reward Models: What Archive Coverage Can and Cannot Certify** (with Fariya Afrin)
+**Stateful CARS: Exact Cross-History Reuse for Policy-Constrained LLM Agents** (with Md Najmus Swaqeeb, Joyanta Jyoti Mondal)
 
-**Task-Aware Spectral Pruning: A Mixture-of-Masks Framework for Efficient LLM Inference** (with Fariya Afrin, Sanjeda Akter, Anuj Sharma)
+**Evaluator Ensembles Under Reward Hacking: Covariance Geometry and Finite-Search Guarantees** (with Fariya Afrin)
 
-**Learning to Forget Attention: Memory Consolidation for Adaptive Compute Reduction** (with Sanjeda Akter, Anuj Sharma)  
+**BLADE: Distilled LLM Regularization for Calibrated Knowledge Graph Completion** (with Rabeya Bosri Tamanna, Sanjeda Akter)
+
+**Conformal Continual Unlearning: Calibrated Projection with Drift-Controlled Coverage Guarantees** (with Sanjeda Akter)
+
+**Persistence Is Not Recall: Transfer-Conditioned Memory Diagnostics for Selective State-Space Models** (with Abu Sa-Adat Mohamed Moon-Im Al Ahsan, Md Najmus Swaqeeb, Joyanta Jyoti Mondal)
+
+**Learning to Forget Attention: Memory Consolidation for Adaptive Compute Reduction** (with Sanjeda Akter)  
 [arXiv:2602.12204](https://arxiv.org/abs/2602.12204)
 
-**StepCOPS: Closed-Testing Lower-Tail Certificates for Language-Model Policy Selection** (with Sanjeda Akter, Anuj Sharma)
+**Quality-Diversity Stress Tests for Process Reward Models: What Archive Coverage Can and Cannot Certify** (with Fariya Afrin)
+
+**Task-Aware Spectral Pruning: A Mixture-of-Masks Framework for Efficient LLM Inference** (with Fariya Afrin)
+
+**StepCOPS: Closed-Testing Lower-Tail Certificates for Language-Model Policy Selection** (with Joyanta Jyoti Mondal)
+
+**Do LoRA Merge Diagnostics Score the Deployed Model?** (with Md Muzakker Hossain)
+
+**Audit-Certified Conformal Routing for Reliable Hybrid Training** (with Sanjeda Akter)
+
+**Tight Online-to-PAC Conversion under Graph-Mixing Dependence** (with Sanjeda Akter)
 
 ---
 
