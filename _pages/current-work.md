@@ -45,8 +45,6 @@ Working on agentic bot systems.
 
 **The Cost of Adaptivity: Matching Lower Bounds Across Learning Problems** (with A. B. Habib)
 
-**Graph Dimensionality Reduction for Contextual Bandits: Pathwise Misspecification Bounds under Noisy Eigenspaces** (with Joyanta J. Mondal)
-
 **Discrepancy-Rounded Fair Bandits with Static and Time-Varying Exposure Floors** (with Joyanta J. Mondal)
 
 **Sub-Quadratic Bisimulation Metrics via Approximate Nearest Neighbors: A Coverage-Augmented Approximation Guarantee** (with Joyanta J. Mondal)

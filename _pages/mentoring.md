@@ -183,6 +183,7 @@ I am passionate about mentoring the next generation of researchers , preferrably
             <p class="text-muted small mb-2">Computer and Information Sciences · University of Delaware · 2022 – Present</p>
             <p class="mb-2">Research on GFlowNet-guided negative sampling for knowledge graph embedding, graph-based and fair contextual bandits, and scalable bisimulation metrics.</p>
             <ul class="list-unstyled small mb-2 mentee-papers">
+              <li>GraphDR-LinUCB — AAAI 2027</li>
               <li>FlowNeg — EACL 2027</li>
               <li>Waste Water Fault Detection — ICCIT 2022</li>
             </ul>
