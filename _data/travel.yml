@@ -20,14 +20,14 @@ states:
   - { name: Connecticut, code: CT, visited: true }
   - { name: Delaware, code: DE, visited: true }
   - { name: Florida, code: FL, visited: true }
-  - { name: Georgia, code: GA, visited: false }
+  - { name: Georgia, code: GA, visited: true }
   - { name: Hawaii, code: HI, visited: true }
   - { name: Idaho, code: ID, visited: true }
   - { name: Illinois, code: IL, visited: true }
   - { name: Indiana, code: IN, visited: true }
   - { name: Iowa, code: IA, visited: true }
   - { name: Kansas, code: KS, visited: true }
-  - { name: Kentucky, code: KY, visited: false }
+  - { name: Kentucky, code: KY, visited: true }
   - { name: Louisiana, code: LA, visited: false }
   - { name: Maine, code: ME, visited: false }
   - { name: Maryland, code: MD, visited: true }
@@ -50,7 +50,7 @@ states:
   - { name: Oregon, code: OR, visited: true }
   - { name: Pennsylvania, code: PA, visited: true }
   - { name: Rhode Island, code: RI, visited: true }
-  - { name: South Carolina, code: SC, visited: false }
+  - { name: South Carolina, code: SC, visited: true }
   - { name: South Dakota, code: SD, visited: true }
   - { name: Tennessee, code: TN, visited: true }
   - { name: Texas, code: TX, visited: true }
@@ -58,7 +58,7 @@ states:
   - { name: Vermont, code: VT, visited: true }
   - { name: Virginia, code: VA, visited: true }
   - { name: Washington, code: WA, visited: true }
-  - { name: West Virginia, code: WV, visited: false }
+  - { name: West Virginia, code: WV, visited: true }
   - { name: Wisconsin, code: WI, visited: true }
   - { name: Wyoming, code: WY, visited: true }
 
@@ -76,7 +76,7 @@ national_parks:
   - { name: Carlsbad Caverns, states: [New Mexico], lat: 32.17, lon: -104.44, visited: true }
   - { name: Channel Islands, states: [California], lat: 34.01, lon: -119.42, visited: false }
   - { name: Chiricahua, states: [Arizona], lat: 32.02, lon: -109.35, visited: false }
-  - { name: Congaree, states: [South Carolina], lat: 33.78, lon: -80.78, visited: false }
+  - { name: Congaree, states: [South Carolina], lat: 33.78, lon: -80.78, visited: true }
   - { name: Crater Lake, states: [Oregon], lat: 42.94, lon: -122.1, visited: true }
   - { name: Cuyahoga Valley, states: [Ohio], lat: 41.24, lon: -81.55, visited: false }
   - { name: Death Valley, states: [California, Nevada], lat: 36.24, lon: -116.82, visited: true }
@@ -91,7 +91,7 @@ national_parks:
   - { name: Grand Teton, states: [Wyoming], lat: 43.73, lon: -110.8, visited: true }
   - { name: Great Basin, states: [Nevada], lat: 38.98, lon: -114.3, visited: false }
   - { name: Great Sand Dunes, states: [Colorado], lat: 37.73, lon: -105.51, visited: false }
-  - { name: Great Smoky Mountains, states: [North Carolina, Tennessee], lat: 35.68, lon: -83.53, visited: false }
+  - { name: Great Smoky Mountains, states: [North Carolina, Tennessee], lat: 35.68, lon: -83.53, visited: true }
   - { name: Guadalupe Mountains, states: [Texas], lat: 31.92, lon: -104.87, visited: true }
   - { name: Haleakalā, states: [Hawaii], lat: 20.72, lon: -156.17, visited: false }
   - { name: Hawaiʻi Volcanoes, states: [Hawaii], lat: 19.38, lon: -155.2, visited: false }
@@ -105,10 +105,10 @@ national_parks:
   - { name: Kobuk Valley, states: [Alaska], lat: 67.55, lon: -159.28, visited: false }
   - { name: Lake Clark, states: [Alaska], lat: 60.97, lon: -153.42, visited: false }
   - { name: Lassen Volcanic, states: [California], lat: 40.49, lon: -121.51, visited: true }
-  - { name: Mammoth Cave, states: [Kentucky], lat: 37.18, lon: -86.1, visited: false }
+  - { name: Mammoth Cave, states: [Kentucky], lat: 37.18, lon: -86.1, visited: true }
   - { name: Mesa Verde, states: [Colorado], lat: 37.18, lon: -108.49, visited: false }
   - { name: Mount Rainier, states: [Washington], lat: 46.85, lon: -121.75, visited: true }
-  - { name: New River Gorge, states: [West Virginia], lat: 38.07, lon: -81.08, visited: false }
+  - { name: New River Gorge, states: [West Virginia], lat: 38.07, lon: -81.08, visited: true }
   - { name: North Cascades, states: [Washington], lat: 48.7, lon: -121.2, visited: true }
   - { name: Olympic, states: [Washington], lat: 47.97, lon: -123.5, visited: true }
   - { name: Petrified Forest, states: [Arizona], lat: 35.07, lon: -109.78, visited: true }
