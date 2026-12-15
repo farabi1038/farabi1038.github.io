@@ -1,0 +1,133 @@
+- title: Forecasting and optimization
+  papers:
+    - id: exact-minimax-design-for-forecasting-a-distribution-from-two-unpaired-snapshots
+      title: "Exact Minimax Design for Forecasting a Distribution from Two Unpaired Snapshots"
+      summary: >-
+        Even perfectly measured snapshots leave uncertainty about how a population changed between
+        surveys. In three Gaussian models, that uncertainty and sampling noise determine the
+        survey spacing and sample sizes that minimize worst-case forecast error.
+      source: ResearchGate
+      url: https://www.researchgate.net/publication/419298753_Exact_Minimax_Design_for_Forecasting_a_Distribution_from_Two_Unpaired_Snapshots
+
+    - id: learning-a-schedule-can-be-exponentially-easier-than-recovering-the-order-with-sanjeda-akter
+      title: "Learning a Schedule Can Be Exponentially Easier Than Recovering the Order"
+      coauthors:
+        - Sanjeda Akter
+      summary: >-
+        For a family of workflows with two task chains, the number of random execution traces
+        needed to find a shortest parallel schedule grows only logarithmically with the number of
+        tasks. Recovering every dependency requires exponentially many traces under the same
+        uniform sampling scheme.
+      source: ResearchGate
+      url: https://www.researchgate.net/publication/419298570_Learning_a_Schedule_Can_Be_Exponentially_Easier_Than_Recovering_the_Order
+
+    - id: which-forecast-errors-matter-for-online-submodular-maximization
+      title: "Which Forecast Errors Matter for Online Submodular Maximization?"
+      summary: >-
+        A forecast can predict almost every arrival and still miss the one item that matters.
+        Giving each item a high enough chance of timely notice can improve selection quality even
+        when the algorithm can replace only a few items per arrival.
+      source: ResearchGate
+      url: https://www.researchgate.net/publication/419297881_Which_Forecast_Errors_Matter_for_Online_Submodular_Maximization
+
+- title: Representation learning
+  papers:
+    - id: separate-representation-learning
+      title: "The Cost of Separate Representation Learning under Partial Observability"
+      coauthors:
+        - Sanjeda Akter
+      summary: >-
+        Two sensors can observe the same process and still learn incompatible features. The paper
+        gives an exact formula for the extra alignment error when each sensor independently
+        chooses which signals to keep.
+      source: ResearchGate
+      url: https://www.researchgate.net/publication/417365941_The_Cost_of_Separate_Representation_Learning_under_Partial_Observability
+
+    - id: pair-free-predictive-alignment
+      title: "Spectral Filtering and Overcomplete Modes for Pair-Free Predictive Alignment"
+      coauthors:
+        - Sanjeda Akter
+      summary: >-
+        In a reversible model, two sensors with unpaired recordings can recover a shared signal
+        that each would otherwise discard. They can filter their observations at two time lags or
+        keep extra features and match them by how fast they change.
+      source: ResearchGate
+      url: https://www.researchgate.net/publication/417378747_Spectral_Filtering_and_Overcomplete_Modes_for_Pair-Free_Predictive_Alignment
+
+- title: Quantum reinforcement learning
+  papers:
+    - id: certified-state-carrying-quantum-natural-policy-gradients-for-average-reward
+      title: "Certified State-Carrying Quantum Natural Policy Gradients for Average Reward"
+      summary: >-
+        A quantum learner can certify and reuse its stationary state across small policy updates.
+        The paper gives a step-size rule that guarantees enough overlap between successive states
+        when the induced Markov chains are reversible and have a uniform spectral gap.
+      source: ResearchGate
+      url: https://www.researchgate.net/publication/419298569_Certified_State-Carrying_Quantum_Natural_Policy_Gradients_for_Average_Reward
+
+    - id: the-cost-of-simulator-bias-in-quantum-assisted-bandits-and-mdps
+      title: "The Cost of Simulator Bias in Quantum-Assisted Bandits and MDPs"
+      summary: >-
+        A biased quantum simulator can favor the wrong action even after many queries. The paper
+        quantifies when simulation reduces regret and shows how observations from the physical
+        environment can check an unknown bias.
+      source: ResearchGate
+      url: https://www.researchgate.net/publication/419298244_The_Cost_of_Simulator_Bias_in_Quantum-Assisted_Bandits_and_MDPs
+
+- title: Quantum error correction
+  papers:
+    - id: the-complexity-of-test-time-compute-in-quantum-erasure-decoding
+      title: "The Complexity of Test-Time Compute in Quantum Erasure Decoding"
+      summary: >-
+        When local decoding stalls, finding the fewest erased qubits to set aside so decoding can
+        resume is NP-complete even for certain sparse codes. The paper also derives how often a
+        list of candidate corrections can resolve the remaining logical ambiguity.
+      source: ResearchGate
+      url: https://www.researchgate.net/publication/419268763_The_Complexity_of_Test-Time_Compute_in_Quantum_Erasure_Decoding
+
+    - id: a-reproducible-erasure-and-cross-code-evaluation-extension-for-quantum-ldpc-decoders
+      title: "A Reproducible Erasure and Cross-Code Evaluation Extension for Quantum LDPC Decoders"
+      summary: >-
+        The benchmark compares decoders across code families and tests how much they rely on flags
+        identifying lost qubits. Corrupting 1% of those flags increased observed failures on all
+        four tested codes, with a statistically significant increase on one.
+      source: ResearchGate
+      url: https://www.researchgate.net/publication/419270916_A_Reproducible_Erasure_and_Cross-Code_Evaluation_Extension_for_Quantum_LDPC_Decoders
+
+- title: Language models
+  papers:
+    - id: position-balanced-aggregation-for-order-robust-llm-decisions-with-sanjeda-akter
+      title: "Position-Balanced Aggregation for Order-Robust LLM Decisions"
+      coauthors:
+        - Sanjeda Akter
+      summary: >-
+        In 22 of 30 equal-budget tests, balancing which item appeared in each prompt position beat
+        random shuffling at recovering the decision obtained by averaging model scores over every
+        ordering.
+      source: ResearchGate
+      url: https://www.researchgate.net/publication/419126774_Position-Balanced_Aggregation_for_Order-Robust_LLM_Decisions
+
+    - id: nonequilibrium-policy-gradients
+      title: "Policy Gradients as Nonequilibrium Monte Carlo: A Fluctuation-Dissipation Theory of Prompted Generation"
+      coauthors:
+        - Sanjeda Akter
+      summary: >-
+        The paper identifies which prompt effects a model update can reproduce. On arithmetic
+        questions, dropping a correction for token history predicted the wrong sign for 11 of the
+        27 prompt effects on reward that exceeded two standard errors in magnitude.
+      source: ResearchGate
+      url: https://www.researchgate.net/publication/418380818_Policy_Gradients_as_Nonequilibrium_Monte_Carlo_A_Fluctuation-Dissipation_Theory_of_Prompted_Generation
+
+- title: Traffic safety
+  papers:
+    - id: large-language-models-for-crash-detection-in-video-a-survey-of-methods-datasets-and-challenges-with-sanjeda-akter-anuj-sharma
+      title: "Large Language Models for Crash Detection in Video: A Survey of Methods, Datasets, and Challenges"
+      coauthors:
+        - Sanjeda Akter
+        - Anuj Sharma
+      summary: >-
+        This survey compares how language and vision-language models combine video and text to
+        detect traffic crashes. It catalogs the datasets, fusion methods, and benchmarks used to
+        evaluate those systems.
+      source: arXiv:2507.02074
+      url: https://arxiv.org/abs/2507.02074

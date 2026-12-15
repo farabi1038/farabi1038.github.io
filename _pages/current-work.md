@@ -12,6 +12,8 @@ nav_order: 7
 **Applied Scientist II at Amazon** (January 2026 - Present)  
 Working on agentic bot systems.
 
+[Browse preliminary work and preprints]({{ '/preliminary-work/' | relative_url }}){: #preprints}
+
 ---
 
 ### Under Review at ICLR 2027
@@ -115,10 +117,10 @@ Posted as *Margin Certificates for Voting Classifiers under Mixing Dependence*. 
 **Minimax Round Complexity of Distributed Offline Dynamic Programming: Discounted Locality, Bit–Radius Tradeoffs, and Gossip Baselines** (solo)\
 [ResearchGate](https://www.researchgate.net/doi/10.13140/RG.2.2.28349.63209)
 
-**[The Cost of Separate Representation Learning under Partial Observability](#separate-representation-learning)** (with Sanjeda Akter)\
+**[The Cost of Separate Representation Learning under Partial Observability]({{ '/preliminary-work/' | relative_url }}#separate-representation-learning)** (with Sanjeda Akter)\
 [ResearchGate](https://www.researchgate.net/publication/417365941_The_Cost_of_Separate_Representation_Learning_under_Partial_Observability)
 
-**[Spectral Filtering and Overcomplete Modes for Pair-Free Predictive Alignment](#pair-free-predictive-alignment)** (with Sanjeda Akter)\
+**[Spectral Filtering and Overcomplete Modes for Pair-Free Predictive Alignment]({{ '/preliminary-work/' | relative_url }}#pair-free-predictive-alignment)** (with Sanjeda Akter)\
 [ResearchGate](https://www.researchgate.net/publication/417378747_Spectral_Filtering_and_Overcomplete_Modes_for_Pair-Free_Predictive_Alignment)
 
 **When Can Prefixes Compile LoRA? Exact Resource-Capped Tests for Frozen Attention** (with Joyanta Jyoti Mondal)\
@@ -133,7 +135,7 @@ Posted as *Margin Certificates for Voting Classifiers under Mixing Dependence*. 
 **Continual Calibration: Stale Conformal Thresholds Fail Under Lifelong LLM Fine-Tuning** (with Sanjeda Akter)\
 Posted as *Continual Calibration: Coverage Can Collapse Before Accuracy in Lifelong LLM Fine-Tuning*. [arXiv:2604.23987](https://arxiv.org/abs/2604.23987)
 
-**[Policy Gradients as Nonequilibrium Monte Carlo: A Fluctuation-Dissipation Theory of Prompted Generation](#nonequilibrium-policy-gradients)** (with Sanjeda Akter)\
+**[Policy Gradients as Nonequilibrium Monte Carlo: A Fluctuation-Dissipation Theory of Prompted Generation]({{ '/preliminary-work/' | relative_url }}#nonequilibrium-policy-gradients)** (with Sanjeda Akter)\
 [DOI: 10.13140/RG.2.2.17235.21285](https://doi.org/10.13140/RG.2.2.17235.21285)
 
 **The Cost of Adaptivity: Matching Lower Bounds Across Learning Problems** (with Adria Binte Habib)\
@@ -200,68 +202,32 @@ Posted as *Online-to-Batch Learning under Geometric Dependence: Sharp Movement C
 
 ---
 
-### Current Preprints
-{: #preprints}
-
-#### Learning from partial observations
-
-##### Exact Minimax Design for Forecasting a Distribution from Two Unpaired Snapshots
-
-Even perfectly measured snapshots leave uncertainty about how a population changed between surveys. In three Gaussian models, that uncertainty and sampling noise determine the survey spacing and sample sizes that minimize worst-case forecast error. [ResearchGate](https://www.researchgate.net/publication/419298753_Exact_Minimax_Design_for_Forecasting_a_Distribution_from_Two_Unpaired_Snapshots)
-
-##### Learning a Schedule Can Be Exponentially Easier Than Recovering the Order *(with Sanjeda Akter)*
-
-For a family of workflows with two task chains, the number of random execution traces needed to find a shortest parallel schedule grows only logarithmically with the number of tasks. Recovering every dependency requires exponentially many traces under the same uniform sampling scheme. [ResearchGate](https://www.researchgate.net/publication/419298570_Learning_a_Schedule_Can_Be_Exponentially_Easier_Than_Recovering_the_Order)
-
-##### Which Forecast Errors Matter for Online Submodular Maximization?
-
-A forecast can predict almost every arrival and still miss the one item that matters. Giving each item a high enough chance of timely notice can improve selection quality even when the algorithm can replace only a few items per arrival. [ResearchGate](https://www.researchgate.net/publication/419297881_Which_Forecast_Errors_Matter_for_Online_Submodular_Maximization)
-
-##### The Cost of Separate Representation Learning under Partial Observability *(with Sanjeda Akter)*
-{: #separate-representation-learning}
-
-Two sensors can observe the same process and still learn incompatible features. The paper gives an exact formula for the extra alignment error when each sensor independently chooses which signals to keep. [ResearchGate](https://www.researchgate.net/publication/417365941_The_Cost_of_Separate_Representation_Learning_under_Partial_Observability)
-
-##### Spectral Filtering and Overcomplete Modes for Pair-Free Predictive Alignment *(with Sanjeda Akter)*
-{: #pair-free-predictive-alignment}
-
-In a reversible model, two sensors with unpaired recordings can recover a shared signal that each would otherwise discard. They can filter their observations at two time lags or keep extra features and match them by how fast they change. [ResearchGate](https://www.researchgate.net/publication/417378747_Spectral_Filtering_and_Overcomplete_Modes_for_Pair-Free_Predictive_Alignment)
-
-#### Quantum learning and error correction
-
-##### Certified State-Carrying Quantum Natural Policy Gradients for Average Reward
-
-A quantum learner can certify and reuse its stationary state across small policy updates. The paper gives a step-size rule that guarantees enough overlap between successive states when the induced Markov chains are reversible and have a uniform spectral gap. [ResearchGate](https://www.researchgate.net/publication/419298569_Certified_State-Carrying_Quantum_Natural_Policy_Gradients_for_Average_Reward)
-
-##### The Cost of Simulator Bias in Quantum-Assisted Bandits and MDPs
-
-A biased quantum simulator can favor the wrong action even after many queries. The paper quantifies when simulation reduces regret and shows how observations from the physical environment can check an unknown bias. [ResearchGate](https://www.researchgate.net/publication/419298244_The_Cost_of_Simulator_Bias_in_Quantum-Assisted_Bandits_and_MDPs)
-
-##### The Complexity of Test-Time Compute in Quantum Erasure Decoding
-
-When local decoding stalls, finding the fewest erased qubits to set aside so decoding can resume is NP-complete even for certain sparse codes. The paper also derives how often a list of candidate corrections can resolve the remaining logical ambiguity. [ResearchGate](https://www.researchgate.net/publication/419268763_The_Complexity_of_Test-Time_Compute_in_Quantum_Erasure_Decoding)
-
-##### A Reproducible Erasure and Cross-Code Evaluation Extension for Quantum LDPC Decoders
-
-The benchmark compares decoders across code families and tests how much they rely on flags identifying lost qubits. Corrupting 1% of those flags increased observed failures on all four tested codes, with a statistically significant increase on one. [ResearchGate](https://www.researchgate.net/publication/419270916_A_Reproducible_Erasure_and_Cross-Code_Evaluation_Extension_for_Quantum_LDPC_Decoders)
-
-#### Language models
-
-##### Position-Balanced Aggregation for Order-Robust LLM Decisions *(with Sanjeda Akter)*
-
-In 22 of 30 equal-budget tests, balancing which item appeared in each prompt position beat random shuffling at recovering the decision obtained by averaging model scores over every ordering. [ResearchGate](https://www.researchgate.net/publication/419126774_Position-Balanced_Aggregation_for_Order-Robust_LLM_Decisions)
-
-##### Policy Gradients as Nonequilibrium Monte Carlo: A Fluctuation-Dissipation Theory of Prompted Generation *(with Sanjeda Akter)*
-{: #nonequilibrium-policy-gradients}
-
-The paper identifies which prompt effects a model update can reproduce. On arithmetic questions, dropping a correction for token history predicted the wrong sign for 11 of the 27 prompt effects on reward that exceeded two standard errors in magnitude. [ResearchGate](https://www.researchgate.net/publication/418380818_Policy_Gradients_as_Nonequilibrium_Monte_Carlo_A_Fluctuation-Dissipation_Theory_of_Prompted_Generation)
-
-##### Large Language Models for Crash Detection in Video: A Survey of Methods, Datasets, and Challenges *(with Sanjeda Akter, Anuj Sharma)*
-
-This survey compares how language and vision-language models combine video and text to detect traffic crashes. It catalogs the datasets, fusion methods, and benchmarks used to evaluate those systems. [arXiv:2507.02074](https://arxiv.org/abs/2507.02074)
-
----
-
 ## Upcoming Presentations
 
 - None
+
+<script>
+  // Move bookmarks from the former preprints section while keeping the venue links on this page.
+  (() => {
+    const topics = new Map([
+      ['preprints', ''],
+      ['learning-from-partial-observations', 'forecasting-and-optimization'],
+      ['quantum-learning-and-error-correction', 'quantum-reinforcement-learning'],
+      ['language-models', 'language-models'],
+    ]);
+    const papers = [
+      {% for topic in site.data.preliminary_work %}
+        {% for paper in topic.papers %}{{ paper.id | jsonify }},{% endfor %}
+      {% endfor %}
+    ];
+    function followMovedPreprint() {
+      const fragment = window.location.hash.slice(1);
+      if (!topics.has(fragment) && !papers.includes(fragment)) return;
+      const destination = new URL(document.getElementById('preprints').href);
+      destination.hash = topics.get(fragment) ?? fragment;
+      window.location.replace(destination.href);
+    }
+    window.addEventListener('hashchange', followMovedPreprint);
+    followMovedPreprint();
+  })();
+</script>
