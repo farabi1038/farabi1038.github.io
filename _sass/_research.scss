@@ -10,20 +10,20 @@
   white-space: nowrap;
 }
 
-.preliminary-count,
-.preliminary-byline {
+.paper-count,
+.paper-byline {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 0.35rem 0.65rem;
 }
 
-.preliminary-count {
+.paper-count {
   margin-bottom: 0.8rem;
   font-weight: 600;
 }
 
-.preliminary-topics {
+.paper-index {
   ul {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -59,13 +59,13 @@
   }
 }
 
-.preliminary-group h2 {
+.paper-group h2 {
   margin: 2rem 0 0.85rem;
   font-size: 1.5rem;
   font-weight: 600;
 }
 
-.preliminary-paper {
+.paper-card {
   display: grid;
   gap: 0.75rem 1.25rem;
   align-items: start;
@@ -86,13 +86,13 @@
     line-height: 1.35;
   }
 
-  .preliminary-byline {
+  .paper-byline {
     margin: 0.4rem 0 0;
     color: var(--global-text-color-light);
     font-size: 0.9375rem;
   }
 
-  .preliminary-summary {
+  .paper-summary {
     max-width: 78ch;
     margin: 0;
   }
@@ -100,7 +100,7 @@
   @media (min-width: 48rem) {
     grid-template-columns: minmax(0, 1fr) auto;
 
-    .preliminary-summary {
+    .paper-summary {
       grid-column: 1 / -1;
     }
   }
@@ -129,25 +129,140 @@
   }
 }
 
-.current-manuscripts p > a[href^="http"] {
-  display: inline-block;
-  margin: 0.2rem 0;
-  padding: 0.25rem 0.6rem;
-  border: 1px solid currentColor;
-  border-radius: 0.35rem;
-  font-size: 0.9375rem;
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 0.15em;
+.paper-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.4rem;
 
-  &:hover {
+  @media (min-width: 48rem) {
+    flex-direction: column;
+  }
+}
+
+.manuscript-link--secondary {
+  background: transparent;
+  border-color: currentColor;
+  color: var(--global-theme-color);
+
+  &:hover,
+  &:focus {
     background: var(--global-theme-color);
     color: var(--global-hover-text-color);
   }
 }
 
+.paper-edition {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--global-text-color-light);
+  font-size: 0.9rem;
+}
+
+.paper-index--years ul {
+  grid-template-columns: repeat(auto-fit, minmax(4.75rem, 1fr));
+}
+
+.publication-list {
+  ol.bibliography li .publication-card {
+    grid-template-columns: minmax(0, 1fr);
+    margin: 0;
+
+    > .abbr,
+    > .publication-entry {
+      width: 100%;
+      max-width: none;
+      padding: 0;
+    }
+
+    > .abbr {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 0;
+
+      abbr {
+        width: auto !important;
+        margin: 0;
+      }
+
+      figure {
+        max-width: 3.5rem;
+        margin: 0;
+      }
+    }
+
+    .author,
+    .periodical {
+      margin-top: 0.3rem;
+      font-size: 0.9375rem;
+    }
+
+    .periodical:empty {
+      display: none;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      margin: 0.7rem 0;
+
+      a.btn {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        margin: 0;
+        border-color: var(--global-theme-color);
+        border-radius: 0.35rem;
+        color: var(--global-theme-color);
+        font-size: 0.875rem;
+        font-weight: 600;
+        text-transform: none;
+      }
+    }
+
+    .paper-edition {
+      margin-top: 0.4rem;
+    }
+
+    .publication-abstract {
+      margin-top: 0.7rem;
+
+      summary {
+        color: var(--global-theme-color);
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      p {
+        margin: 0.5rem 0 0;
+      }
+    }
+
+    @media (min-width: 40rem) {
+      grid-template-columns: minmax(0, 1fr) auto;
+
+      > .abbr {
+        grid-area: 1 / 2;
+        flex-direction: column;
+        align-items: flex-end;
+
+        figure {
+          max-width: 5rem;
+        }
+      }
+
+      > .publication-entry {
+        grid-area: 1 / 1;
+      }
+    }
+  }
+}
+
 a.preprint-news-link,
-.current-manuscripts strong > a {
+.paper-card h3 > a {
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 0.15em;
@@ -155,7 +270,8 @@ a.preprint-news-link,
 
 .manuscript-link:focus-visible,
 .preprint-news-link:focus-visible,
-.preliminary-topics a:focus-visible,
+.paper-index a:focus-visible,
+.publication-card a:focus-visible,
 .current-manuscripts a:focus-visible {
   outline: 2px solid var(--global-text-color);
   outline-offset: 3px;

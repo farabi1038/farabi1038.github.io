@@ -1,6 +1,21 @@
 ---
 ---
-<div class="row">
+{% assign doi_url = null %}
+{% assign arxiv_url = null %}
+{% assign author_array_size = entry.author_array | size %}
+{% if entry.doi %}{% assign doi_url = entry.doi | prepend: 'https://doi.org/' %}{% endif %}
+{% if entry.arxiv %}{% assign arxiv_url = entry.arxiv | prepend: 'https://arxiv.org/abs/' %}{% endif %}
+{% if entry.publication_source %}
+  {% assign primary_url = entry.html | default: doi_url %}
+  {% assign primary_label = entry.publication_source %}
+{% elsif entry.conference_url %}
+  {% assign primary_url = entry.conference_url %}
+  {% assign primary_label = entry.conference_source %}
+{% else %}
+  {% assign primary_url = arxiv_url %}
+  {% assign primary_label = 'arXiv preprint' %}
+{% endif %}
+<div class="row{% if page.paper_cards %} paper-card publication-card{% if author_array_size == 1 %} paper-card--solo{% endif %}{% endif %}">
   {% if site.enable_publication_thumbnails %}
     <div class="col col-sm-2 abbr">
       {%- if entry.abbr -%}
@@ -51,15 +66,20 @@
   {% endif %}
 
   <!-- Entry bib key -->
-  <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
+  <div id="{{ entry.key }}" class="publication-entry {% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
     <!-- Title -->
-    <div class="title">{{ entry.title }}</div>
+    {% if page.paper_cards %}
+      <h3 class="title">{{ entry.title }}</h3>
+    {% else %}
+      <div class="title">{{ entry.title }}</div>
+    {% endif %}
     <!-- Author -->
     <div class="author">
-      {% assign author_array_size = entry.author_array | size %}
-
       {% assign author_array_limit = author_array_size %}
-      {% if site.max_author_limit and author_array_size > site.max_author_limit %}
+      {% if page.paper_cards and author_array_size == 1 -%}
+        <span class="solo-badge">Solo-authored</span>
+      {%- endif %}
+      {% if page.paper_cards != true and site.max_author_limit and author_array_size > site.max_author_limit %}
         {% assign author_array_limit = site.max_author_limit %}
       {% endif %}
 
@@ -139,7 +159,9 @@
           {{- more_authors_hide -}}
         </span>
       {% endif %}
-      {% if entry.annotation %}
+      {% if entry.annotation and page.paper_cards %}
+        <small class="d-block">{{ entry.annotation | strip_html | escape }}</small>
+      {% elsif entry.annotation %}
         <i
           class="fa-solid fa-circle-info ml-1"
           data-toggle="popover"
@@ -182,32 +204,48 @@
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
-      {{ periodical | strip }}
+      {% if entry.publication_status == 'Accepted' %}
+        {{ entry.abbr }}
+        {{ entry.year }} · Accepted
+      {% elsif page.paper_cards and entrytype_text contains entry.year %}
+        {{ entrytype }}
+      {% else %}
+        {{ periodical | strip }}
+      {% endif %}
     </div>
-    <div class="periodical">
-      {{ entry.note | strip }}
-    </div>
+    {% if entry.note %}
+      <div class="periodical">{{ entry.note | strip }}</div>
+    {% endif %}
 
     <!-- Links/Buttons -->
     <div class="links">
+      {% if primary_url %}
+        {% if page.paper_cards %}
+          {% include manuscript-link.liquid url=primary_url label=primary_label title=entry.title %}
+        {% else %}
+          <a href="{{ primary_url | escape }}" class="btn btn-sm z-depth-0">{{ primary_label | escape }}</a>
+        {% endif %}
+      {% elsif page.paper_cards and entry.publication_status == 'Accepted' %}
+        <span class="paper-edition">Proceedings link pending verification</span>
+      {% endif %}
       {% if entry.award %}
         <a class="award btn btn-sm z-depth-0" role="button">
           {%- if entry.award_name %}{{ entry.award_name }}{% else %}Awarded{% endif -%}
         </a>
       {% endif %}
-      {% if entry.abstract %}
+      {% if entry.abstract and page.paper_cards != true %}
         <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
       {% endif %}
-      {% if entry.doi %}
-        <a href="https://doi.org/{{ entry.doi }}" class="btn btn-sm z-depth-0" role="button">DOI</a>
+      {% if doi_url and doi_url != primary_url %}
+        <a href="{{ doi_url }}" class="btn btn-sm z-depth-0">DOI</a>
       {% endif %}
-      {% if entry.arxiv %}
-        <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
+      {% if arxiv_url and arxiv_url != primary_url %}
+        <a href="{{ arxiv_url }}" class="btn btn-sm z-depth-0">arXiv preprint</a>
       {% endif %}
       {% if entry.bibtex_show %}
         <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
       {% endif %}
-      {% if entry.html %}
+      {% if entry.html and entry.html != primary_url %}
         {% if entry.html contains '://' %}
           <a href="{{ entry.html }}" class="btn btn-sm z-depth-0" role="button">HTML</a>
         {% else %}
@@ -257,6 +295,14 @@
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
       {% endif %}
     </div>
+    {% if page.paper_cards and entry.tldr %}
+      <p class="paper-summary">{{ entry.tldr | escape }}</p>
+    {% endif %}
+    {% if page.paper_cards and entry.preprint_title %}
+      <p class="paper-edition">
+        Preprint title <cite>{{ entry.preprint_title | escape }}</cite>.
+      </p>
+    {% endif %}
     {% if site.enable_publication_badges %}
       {% assign entry_has_altmetric_badge = false %}
       {% if entry.altmetric and entry.altmetric != 'false' %}
@@ -349,7 +395,12 @@
       </div>
     {% endif %}
 
-    {% if entry.abstract %}
+    {% if entry.abstract and page.paper_cards %}
+      <details class="publication-abstract">
+        <summary>Full abstract</summary>
+        <p>{{ entry.abstract }}</p>
+      </details>
+    {% elsif entry.abstract %}
       <!-- Hidden abstract block -->
       <div class="abstract hidden">
         <p>{{ entry.abstract }}</p>

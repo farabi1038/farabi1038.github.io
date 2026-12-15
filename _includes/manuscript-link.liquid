@@ -1,0 +1,8 @@
+<a
+  class="manuscript-link{% if include.secondary and include.secondary > 0 %} manuscript-link--secondary{% endif %}"
+  href="{{ include.url | escape }}"
+  aria-label="{{ include.label | escape }} — {{ include.title | strip_html | escape }}"
+>
+  {{ include.label | escape }}
+  <i class="ti ti-arrow-up-right" aria-hidden="true"></i>
+</a>

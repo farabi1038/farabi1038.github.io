@@ -1,0 +1,12 @@
+<nav class="paper-index" aria-label="{{ include.label }}">
+  <ul>
+    {% for group in include.groups %}
+      <li>
+        <a href="#{{ group.title | slugify }}">
+          {{- group.label | default: group.title | escape }}
+          <i class="ti ti-arrow-down" aria-hidden="true"></i
+        ></a>
+      </li>
+    {% endfor %}
+  </ul>
+</nav>

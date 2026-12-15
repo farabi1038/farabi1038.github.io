@@ -98,7 +98,11 @@ Created ensemble learning approach for robust sidewalk detection to enhance road
 
 ## Open to Collaborations
 
-I am actively seeking collaborations in:
+These collaborations are a personal hobby for me. I do them for fun and to spend time with people I already know from school, work, or another part of my life. I keep them separate from my professional work. I give particular consideration to people from BRAC University because of how much my undergraduate education there shaped me.
+
+People I haven’t met do reach out about projects. I usually decline those invitations simply because the added responsibility makes the project feel like a duty and takes the fun out of it for me.
+
+I welcome project ideas in these areas.
 
 - Computer vision for transportation systems
 - LLM applications in safety-critical domains

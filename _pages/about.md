@@ -284,9 +284,12 @@ I am an **Applied Scientist at Amazon** and recently completed my **Ph.D. in Com
     <h4 class="card-title text-center mb-4">
       <i class="fas fa-handshake text-primary mr-2"></i>Let's Work Together
     </h4>
+    <p><strong>I do these collaborations for fun and to spend time with people I already know.</strong> I keep them separate from my professional work. I especially enjoy picking up a research question with someone I share memories with, whether we met at school, at work, or elsewhere.</p>
+    <p>I do get invitations from people I haven’t met, and I usually decline them simply because the extra responsibility makes a hobby feel like another job. For me, that takes the fun out of it.</p>
+    <p>BRAC University gave me my start as an undergraduate. One way I like to give back is by making time for students, alumni, and others in the BRAC community.</p>
     
     <div class="row">
-      <div class="col-md-6 mb-3">
+      <div class="col-12 mb-3">
         <h5><i class="fas fa-lightbulb text-warning mr-2"></i>Research Areas</h5>
         <ul class="list-unstyled ml-2">
           <li class="mb-2"><i class="fas fa-check-circle text-success mr-2"></i>Computer vision for safety-critical systems</li>
@@ -296,15 +299,6 @@ I am an **Applied Scientist at Amazon** and recently completed my **Ph.D. in Com
         </ul>
       </div>
       
-      <div class="col-md-6 mb-3">
-        <h5><i class="fas fa-briefcase text-info mr-2"></i>Opportunities</h5>
-        <div class="opportunity-tags">
-          <span class="badge badge-primary badge-lg mb-2"><i class="fas fa-flask"></i> Research Collaborations</span>
-          <span class="badge badge-info badge-lg mb-2"><i class="fas fa-handshake"></i> Consulting Projects</span>
-          <span class="badge badge-success badge-lg mb-2"><i class="fas fa-graduation-cap"></i> Academic Partnerships</span>
-          <span class="badge badge-warning badge-lg mb-2"><i class="fas fa-industry"></i> Industry Consulting</span>
-        </div>
-      </div>
     </div>
     
     <div class="text-center mt-4 pt-3 border-top">
@@ -451,14 +445,6 @@ I am an **Applied Scientist at Amazon** and recently completed my **Ph.D. in Com
 
 .collab-card .border-top {
   border-color: var(--global-divider-color) !important;
-}
-
-.opportunity-tags .badge-lg {
-  font-size: 0.95rem;
-  padding: 0.6rem 1rem;
-  margin: 0.25rem;
-  font-weight: 500;
-  display: inline-block;
 }
 
 /* Button Styles */

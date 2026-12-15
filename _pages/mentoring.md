@@ -9,7 +9,11 @@ nav_order: 9
 
 ## Mentoring
 
-I am passionate about mentoring the next generation of researchers , preferrably from my undergrad School (Brac University). Below are researchers I have collaborated with on research projects, advised on technical work, or guided through publications and career transitions.
+Research collaborations are something I do for fun, on my own time. I take them on for the chance to spend time with people I already know and share memories with, including people I met at school or at work. When mentoring, I give particular consideration to people from BRAC University because of how much my undergraduate years there gave me.
+
+I also get research invitations from people I haven’t met. I usually decline them simply because the extra responsibility makes a hobby feel like another job, and I lose the enjoyment that drew me to it.
+
+These are researchers I have worked with on projects, advised on technical questions, or supported through publications and career transitions.
 
 ---
 
@@ -257,7 +261,7 @@ I believe research mentoring is a two-way collaboration. My approach focuses on:
 - **Career-aware mentoring** that supports both academic and industry trajectories
 - **Open communication** with regular check-ins and clear feedback
 
-If you are interested in collaborating or being mentored on research in computer vision, LLMs, reinforcement learning, calibration, or transportation AI, please reach out.
+If you have a question in computer vision, LLMs, reinforcement learning, calibration, or transportation AI that you would enjoy exploring together, tell me about it when you get in touch. If we know each other or you are part of the BRAC community, I would love to hear about that connection.
 
 ---
 

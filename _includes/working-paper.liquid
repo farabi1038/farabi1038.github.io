@@ -1,0 +1,37 @@
+{% assign paper = include.paper %}
+<article class="paper-card{% if paper.solo %} paper-card--solo{% endif %}" aria-labelledby="{{ include.id }}">
+  <header>
+    <h3 id="{{ include.id }}">
+      {% if include.preprint %}
+        <a href="{{ '/preliminary-work/' | relative_url }}#{{ include.preprint }}">{{ paper.title | escape }}</a>
+      {% else %}
+        {{ paper.title | escape }}
+      {% endif %}
+    </h3>
+    {% if paper.solo %}
+      <p class="paper-byline">
+        <span class="solo-badge">Solo-authored</span> {{ site.first_name | escape }}
+        {{ site.last_name | escape }}
+      </p>
+    {% elsif paper.coauthors %}
+      <p class="paper-byline">With {{ paper.coauthors | array_to_sentence_string | escape }}</p>
+    {% endif %}
+  </header>
+  {% if include.links or paper.url %}
+    <div class="paper-actions">
+      {% for link in include.links %}
+        {% assign label = link.source | prepend: 'Read on ' %}
+        {% include manuscript-link.liquid url=link.url label=label title=paper.title secondary=forloop.index0 %}
+      {% else %}
+        {% assign label = paper.source | split: ':' | first | prepend: 'Read on ' %}
+        {% include manuscript-link.liquid url=paper.url label=label title=paper.title %}
+      {% endfor %}
+    </div>
+  {% endif %}
+  <p class="paper-summary">{{ paper.summary | escape }}</p>
+  {% if paper.posted_as %}
+    <p class="paper-edition">
+      Posted as <cite>{{ paper.posted_as | escape }}</cite>.
+    </p>
+  {% endif %}
+</article>

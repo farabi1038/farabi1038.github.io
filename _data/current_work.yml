@@ -1,0 +1,654 @@
+- title: "Under Review at ICLR 2027"
+  label: "ICLR 2027 · Under review"
+  papers:
+    - title: "Certification Frontiers for Gaussian LoRA: Independent Priors, Posterior Risk, and Prediction-Preserving Balancing"
+      coauthors:
+        - Joyanta Jyoti Mondal
+      summary: >-
+        A low-rank adapter can make exactly the same predictions under different parameterizations.
+        The paper finds how much that freedom can tighten a PAC-Bayes bound and when the measured
+        prediction error already rules out a useful certificate.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2609.32271
+
+    - title: "Statistical Rank Transport for Efficient Conformal Recalibration After Model Updates"
+      coauthors:
+        - Sanjeda Akter
+      summary: >-
+        After a model update, a small sample estimates how the ranks of old calibration scores have
+        shifted. Only the examples near the new cutoff need to be scored again to recover a valid
+        conformal threshold.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.35484.45445
+
+    - title: "Uniform Ensembles under Dependence: Calibration and Protected Replacement"
+      coauthors:
+        - Sanjeda Akter
+      summary: >-
+        When training examples are dependent, uniform bootstrap voting can still be optimal. The paper
+        measures how much independent evidence is needed to justify replacing it with a different
+        ensemble.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.31290.15041
+
+    - title: "Topology-Aware State Abstraction with Tangle Cores for Markov Decision Processes"
+      coauthors:
+        - Sanjeda Akter
+      summary: >-
+        A doorway can belong to both rooms it connects. Overlapping groups of states capture this kind
+        of shared boundary in a decision process, with bounds on the error introduced by compression.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2606.00427
+
+    - title: "Certify the Event: Target Geometry and Measurement Depth"
+      coauthors:
+        - Fariya Afrin
+      summary: >-
+        When a generator sees worked examples in different orders, an average uncertainty score can
+        hide a low verifier pass rate. The paper derives the sharp cutoff at which the score certifies
+        the required pass rate.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.23474.98243
+
+    - title: "What Intervention Loss Certifies: Sharp Bounds for Factor Separation"
+      coauthors:
+        - Fariya Afrin
+      summary: >-
+        An intervention can leave an encoder’s output nearly unchanged while missing a dependency it
+        never tests. The paper computes the largest amount of factor mixing compatible with the
+        observed losses.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.11730.93129
+
+    - title: "Selection-Safe Conformal Early Exit: Distribution-Free Coverage under Adaptive Depth"
+      coauthors:
+        - Adria Binte Habib
+      summary: >-
+        Calibrating each early exit separately can lose coverage when a model chooses where to stop.
+        One threshold for the whole path gives valid prediction sets across different stopping rules
+        and inference budgets.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2610.20773
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.12779.50726
+
+    - title: "Curvature as Decoder State for Strongly Convex Unlearning: Exactness above the Shared-State Threshold"
+      coauthors:
+        - Abu Sa-Adat Mohamed Moon-Im Al Ahsan
+        - Md Najmus Swaqeeb
+      posted_as: "Curvature as Decoder State: Exact Cache-Update Frontiers for Strongly Convex Unlearning"
+      summary: >-
+        When a model must forget a training example, the information saved before the request
+        determines how closely it can reproduce retraining. Ridge regression makes the tradeoff
+        between stored curvature and later communication exact.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.28511.42409
+
+    - title: "BlockFAMQ: Realized-Residual Curvature for Complete-Checkpoint Mamba Quantization"
+      coauthors:
+        - Md Najmus Swaqeeb
+        - Abu Sa-Adat Mohamed Moon-Im Al Ahsan
+      summary: >-
+        BlockFAMQ decides which Mamba weights get extra precision by measuring how their actual
+        rounding errors interact. This improves accuracy over scoring weights independently under the
+        same checkpoint size limit.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.15089.65129
+
+    - title: "Concentration-Scaled Grassmannian Routing for Controllable Mixture-of-Experts"
+      coauthors:
+        - Sanjeda Akter
+      posted_as: "Grassmannian Mixture-of-Experts: Concentration-Controlled Routing on Subspace Manifolds"
+      summary: >-
+        A router compares tokens with expert subspaces. A concentration parameter controls how sharply
+        it favors a few experts, giving a continuous way to adjust how often each expert is used.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2602.17798
+
+    - title: "When Occupancy Multiplicity Makes Auditing Hard: A Conditional Query Lower Bound"
+      coauthors:
+        - Sanjeda Akter
+      posted_as: "Auditing Near-Optimal Policies Can Be Exponentially Hard: Conditional Query Lower Bounds via Occupancy Rashomon Capacity"
+      summary: >-
+        Many policies can earn nearly the same reward while visiting very different states. The paper
+        constructs settings where telling these policies apart requires exponentially many local audit
+        queries.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2606.00414
+
+    - title: "Route-Conditioned Prediction Extrapolation: Dependent-Data Directions, Persistence, and Certification"
+      coauthors:
+        - Sanjeda Akter
+      summary: >-
+        The method moves a pooled predictor in a direction learned from predictors fitted to
+        individual routes. It tests when extrapolating past their average improves predictions on
+        dependent sequences.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.19546.09921
+
+    - title: "CODS: Iterative Bellman-Residual Data Selection for Reusable Offline Reinforcement Learning"
+      coauthors:
+        - Sanjeda Akter
+        - Abu Sa-Adat Mohamed Moon-Im Al Ahsan
+        - Md Najmus Swaqeeb
+      summary: >-
+        CODS repeatedly updates a critic to find transitions with large Bellman errors. The resulting
+        fixed subset can be reused across offline reinforcement-learning runs.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2608.07719
+
+    - title: "Before Answering: Evidence Sufficiency under Size-Matched Memory Construction"
+      coauthors:
+        - Joyanta Jyoti Mondal
+        - Md Shifatul Ahsan Apurba
+        - Mridul Banik
+        - Md Masud Al Mahmud
+      summary: >-
+        Deleting evidence from a benchmark also shortens the input, so an agent can sometimes guess
+        that evidence is missing by counting paragraphs. Matching input sizes removes that shortcut.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2609.32269
+
+- title: "Under Review at ACL Rolling Review (October 2026 Cycle)"
+  label: "ACL Rolling Review · October 2026"
+  papers:
+    - title: "Opportunity Is Not Realizability: Selection-Valid Diagnostics for Multi-LLM Routing"
+      coauthors:
+        - Abu Sa-Adat Mohamed Moon-Im Al Ahsan
+        - Md Najmus Swaqeeb
+      summary: >-
+        The best model for each query is easy to identify after seeing the answers. The paper measures
+        how much of that advantage a router can recover from signals available before any model
+        answers.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2608.08265
+
+    - title: "Spectral-Guided Diffusion: Accelerating Inference via Static Spectral Layer Scheduling"
+      coauthors:
+        - Abu Sa-Adat Mohamed Moon-Im Al Ahsan
+        - Md Najmus Swaqeeb
+        - Sanjeda Akter
+      summary: >-
+        A statistic of a diffusion model’s pretrained weights determines how long each residual update
+        can be cached. The resulting schedule skips repeated computation during generation.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2609.29505
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.33364.77445
+
+    - title: "Calibrated Speculative Decoding: A General Risk-Control Wrapper for Speculative Policies"
+      coauthors:
+        - Md Najmus Swaqeeb
+        - Abu Sa-Adat Mohamed Moon-Im Al Ahsan
+        - Sanjeda Akter
+      summary: >-
+        The method tests complete speculative decoding policies on held-out examples. It can select a
+        faster policy while controlling the risk of a declared failure in its final outputs.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.12299.45608
+
+    - title: "Private Faithfulness Certification for RAG: Fixed-Horizon and Sequential Calibration"
+      coauthors:
+        - Sanjeda Akter
+      posted_as: "Private Anytime Selective-Risk Certification for Federated Retrieval-Augmented Generation: Guarantees and Empirical Limits"
+      summary: >-
+        Sites can audit a retrieval-augmented generator by sharing noisy counts of scores and errors.
+        Sequential bounds let them monitor the error rate among accepted answers while protecting
+        individual records.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2608.07913
+
+    - title: "Accuracy Gaps Warn but Do Not Certify: Auditing Cross-Domain Recalibration of LLM Judges"
+      coauthors:
+        - Fariya Afrin
+      posted_as: "When Accuracy Gaps Fail to Certify: Auditing Cross-Domain Recalibration of LLM Judges"
+      summary: >-
+        An accuracy gap between domains can warn that a language-model judge needs recalibration.
+        Experiments across judges and generators show how little the gap alone establishes about the
+        new domain.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2609.27954
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.26280.33282
+
+    - title: "CS-WCP: Finite-Sample Robust Conformal Prediction for LLM-Judge Traffic Shifts"
+      coauthors:
+        - Fariya Afrin
+        - Sanjeda Akter
+      posted_as: "CS-WCP: Robust Conformal Sets for LLM-Judge Traffic Shifts with Uncertain Group Proportions"
+      summary: >-
+        When the mix of tasks changes, prediction sets from a language-model judge can lose coverage.
+        The method accounts for uncertainty in each group’s prevalence when constructing the sets.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2609.27955
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.32991.21928
+
+    - title: "ProxyMix: Shared Replay Control for Continual Instruction Tuning"
+      coauthors:
+        - Fariya Afrin
+      posted_as: "Dynamic Proxy-Mixing: Transferring Replay Controllers from Small to Large Models for Continual Instruction Tuning"
+      summary: >-
+        A small model learns which past examples to replay during continual instruction tuning. The
+        study tests whether that replay policy can limit forgetting when transferred to a larger
+        model.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2606.00400
+
+    - title: "From Spectral Saliency to Finite Deletion: Evaluating Selective Language Model Edits"
+      coauthors:
+        - Joyanta Jyoti Mondal
+      summary: >-
+        Removing a component of a language model is a larger change than the tiny perturbation used to
+        rank it. The study tests how well those rankings predict a targeted loss of ability while
+        preserving other tasks.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2610.18098
+
+    - title: "Candidate-Label Saliency for Efficient Conformal Pruning of Text Classifiers"
+      coauthors:
+        - Joyanta Jyoti Mondal
+        - Adria Binte Habib
+      summary: >-
+        The method uses gradients from two plausible labels to choose classifier weights to prune. It
+        measures whether recalibrated prediction sets still give users a short list of alternatives.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2608.23744
+
+    - title: "Spectral Tail Interventions in Decoder-Only Language Models: Sensitivity Beyond Perturbation Size"
+      coauthors:
+        - Sanjeda Akter
+        - Md Najmus Swaqeeb
+        - Abu Sa-Adat Mohamed Moon-Im Al Ahsan
+      posted_as: "Spectral Tail Interventions in Decoder-Only Language Models: Reasoning-Sensitive Weight Structure from Controlled Surgery"
+      summary: >-
+        Controlled edits to the upper end of a transformer’s weight spectrum isolate its contribution
+        to reasoning. Across the tested models and tasks, editing the learned directions caused more
+        damage than matched random edits.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2609.26165
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.21742.78401
+
+    - title: "Anytime-Valid Lift Monitoring from Reused Logits"
+      coauthors:
+        - Sanjeda Akter
+      posted_as: "Anytime-Valid Answer Sufficiency Certificates for LLM Generation via Sequential Information Lift"
+      summary: >-
+        A sequential test compares a generator with a weaker baseline and stops when the output has
+        supplied enough additional information. It reuses existing logits to reduce the cost of
+        monitoring.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2510.06478
+
+    - title: "When Is Language-Model Advice Worth Buying? A Matched-Budget Study of Predictive Gating in Reinforcement Learning"
+      coauthors:
+        - Md Najmus Swaqeeb
+        - Abu Sa-Adat Mohamed Moon-Im Al Ahsan
+        - Joyanta Jyoti Mondal
+      summary: >-
+        A reinforcement-learning agent estimates the value of the action it could actually execute
+        after buying language-model advice. It requests advice only when the estimated benefit covers
+        its price.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2609.29548
+
+- title: "Planned for ICML 2027"
+  label: "ICML 2027 · Planned"
+  papers:
+    - title: "Auditing Reinforcement Learning Explanations: Quantifier Frontiers, Strategy Representation, and Verifiable Islands"
+      coauthors:
+        - Md Najmus Swaqeeb
+        - Joyanta Jyoti Mondal
+      summary: >-
+        Checking a supplied explanation for a reinforcement-learning policy can be much easier than
+        proving that some adequate explanation exists. The paper identifies how the type of claim and
+        the policy representation change the verification problem.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.29537.06248
+
+    - title: "PairCert-RLSVI: Residual-Certified Actions for Low-Rank Randomized Value Iteration"
+      coauthors:
+        - Abu Sa-Adat Mohamed Moon-Im Al Ahsan
+        - Joyanta Jyoti Mondal
+      summary: >-
+        PairCert-RLSVI checks whether a low-rank approximation selects the same action as the full
+        randomized value update. When the residual leaves that comparison unresolved, it falls back to
+        the full computation.
+
+    - title: "Margin-Based Generalization of Voting Classifiers under Graph-Mixing Dependence"
+      coauthors:
+        - Adria Binte Habib
+        - Joyanta Jyoti Mondal
+      posted_as: "Margin Certificates for Voting Classifiers under Mixing Dependence"
+      summary: >-
+        The paper bounds the population error of a voting classifier trained on dependent
+        observations. The bound links voting margins to the number of training blocks that are
+        approximately independent.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2610.24166
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.31214.78406
+
+    - title: "One-Step Accuracy Is Not Enough: Planning-Geometry-Preserving Compression of State-Space World Models"
+      coauthors:
+        - Adria Binte Habib
+      summary: >-
+        Screening compressed world models by prediction error can discard every model that makes
+        the best control decisions. A linear example shows exactly how much control performance
+        that screening step can cost.
+
+    - title: "Minimax Round Complexity of Distributed Offline Dynamic Programming: Discounted Locality, Bit–Radius Tradeoffs, and Gossip Baselines"
+      solo: true
+      summary: >-
+        How far the value of a state depends on distant data determines how many rounds of
+        communication distributed offline planning needs. The paper gives matching locality bounds and
+        studies the tradeoff with the number of bits exchanged.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.28349.63209
+
+    - preprint: "separate-representation-learning"
+
+    - preprint: "pair-free-predictive-alignment"
+
+    - title: "When Can Prefixes Compile LoRA? Exact Resource-Capped Tests for Frozen Attention"
+      coauthors:
+        - Joyanta Jyoti Mondal
+      summary: >-
+        A continuous prefix can replace some low-rank attention updates while a head stays frozen. The
+        paper gives tests for whether the head can observe and reproduce the required change within a
+        fixed resource budget.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2609.36766
+
+    - title: "One-Step Curvature Probes Miss the Fitting Operator: Retained Capacity and Terminal Null-Space Correction for Continual Learning"
+      coauthors:
+        - Abu Sa-Adat Mohamed Moon-Im Al Ahsan
+        - Md Najmus Swaqeeb
+      summary: >-
+        A training direction can have low curvature on an old task and still lead to forgetting when
+        the new task reaches the same fit. The analysis separates loss caused by fitting the new task
+        from avoidable movement.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2610.03952
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.21800.53764
+
+    - title: "Exclusivity Without Marginal Loss: A Coupled-Rounding Primitive and Full-LP Obstruction for Chromatic Correlation Clustering"
+      coauthors:
+        - Sanjeda Akter
+      summary: >-
+        A cluster can take only one color, although a fractional solution assigns several color
+        probabilities. The rounding rule preserves those probabilities at each pivot while making
+        competing claims mutually exclusive.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.28035.05922
+
+    - title: "Continual Calibration: Stale Conformal Thresholds Fail Under Lifelong LLM Fine-Tuning"
+      coauthors:
+        - Sanjeda Akter
+      posted_as: "Continual Calibration: Coverage Can Collapse Before Accuracy in Lifelong LLM Fine-Tuning"
+      summary: >-
+        A continually tuned language model can retain its accuracy while prediction sets calibrated
+        before tuning miss their coverage target. The study tracks this drift and tests replay as a
+        way to recalibrate.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2604.23987
+
+    - preprint: "nonequilibrium-policy-gradients"
+      links:
+        - source: ResearchGate (DOI)
+          url: https://doi.org/10.13140/RG.2.2.17235.21285
+
+    - title: "The Cost of Adaptivity: Matching Lower Bounds Across Learning Problems"
+      coauthors:
+        - Adria Binte Habib
+      summary: >-
+        The paper quantifies the extra uncertainty that comes with choosing which Gaussian quantity to
+        inspect and when to inspect it after seeing the data. The price depends on both the number of
+        choices and the time horizon.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2608.08826
+
+    - title: "Discrepancy-Rounded Fair Bandits with Static and Time-Varying Exposure Floors"
+      coauthors:
+        - Joyanta Jyoti Mondal
+        - Anuj Sharma
+      summary: >-
+        A bandit scheduler converts fractional exposure targets into individual selections while
+        meeting each block’s minimum allocation. The analysis shows how regret depends on the
+        selections still free to be optimized.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2607.22935
+
+    - title: "Sub-Quadratic Bisimulation Metrics via Approximate Nearest Neighbors: Coverage-Augmented Guarantees and Computable Two-Sided Certificates"
+      coauthors:
+        - Joyanta Jyoti Mondal
+      summary: >-
+        A nearest-neighbor index identifies which state pairs need an expensive behavioral-distance
+        update. Upper and lower estimates track the error from skipping pairs, including parts of the
+        state space the index could miss.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2608.06762
+
+    - title: "Finite Constant Frontiers and Auditable Regret Certificates for Average-Reward Reinforcement Learning"
+      coauthors:
+        - Abu Sa-Adat Mohamed Moon-Im Al Ahsan
+        - Md Najmus Swaqeeb
+      summary: >-
+        The paper builds explicit numerical lower bounds for regret in average-reward decision
+        processes. A common comparison protocol shows which differences between guarantees come from
+        constants, assumptions, or prior information.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2608.07725
+
+    - title: "Adversary-Aligned Error Propagation for Robust Reinforcement Learning under Function Approximation"
+      coauthors:
+        - Md Najmus Swaqeeb
+        - Abu Sa-Adat Mohamed Moon-Im Al Ahsan
+      summary: >-
+        An error in a fitted value function matters for robust planning only to the extent that a
+        plausible transition model can expose it. The analysis measures approximation error through
+        those transition models.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.15031.89766
+
+- title: "Planned for ACL 2027"
+  label: "ACL 2027 · Planned"
+  papers:
+    - title: "Stateful CARS: Exact Cross-History Reuse for Policy-Constrained LLM Agents"
+      coauthors:
+        - Md Najmus Swaqeeb
+        - Joyanta Jyoti Mondal
+      summary: >-
+        A tool-using agent can reuse evidence that a continuation is invalid across histories with
+        matching conditions. The paper gives conditions under which the sampler preserves the exact
+        distribution over valid trajectories.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2608.08282
+
+    - title: "Evaluator Ensembles Under Reward Hacking: Covariance Geometry and Finite-Search Guarantees"
+      coauthors:
+        - Fariya Afrin
+      summary: >-
+        Several judges can agree because they share the same error. The paper separates shared error
+        from disagreement and bounds the bias introduced by choosing the highest-scoring response from
+        many candidates.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2608.08002
+
+    - title: "BLADE: Distilled LLM Regularization for Calibrated Knowledge Graph Completion"
+      coauthors:
+        - Rabeya Bosri Tamanna
+        - Sanjeda Akter
+      summary: >-
+        BLADE distinguishes whether a knowledge-graph fact is true from whether someone recorded it.
+        It distills language-model judgments during training so it can estimate probabilities without
+        consulting the language model at inference.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2609.29487
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.22295.74401
+
+    - title: "Conformal Continual Unlearning: Calibrated Projection with Drift-Controlled Coverage Guarantees"
+      coauthors:
+        - Sanjeda Akter
+      posted_as: "Conformal Continual Unlearning: From Score Preservation to Auditable Answer Sets"
+      summary: >-
+        Successive requests to forget data can make a model’s earlier uncertainty estimates
+        unreliable. The method removes portions of each update that are most likely to disturb its
+        calibrated prediction sets.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.30754.39366
+
+    - title: "Persistence Is Not Recall: Transfer-Conditioned Memory Diagnostics for Selective State-Space Models"
+      coauthors:
+        - Abu Sa-Adat Mohamed Moon-Im Al Ahsan
+        - Md Najmus Swaqeeb
+        - Joyanta Jyoti Mondal
+      summary: >-
+        A slowly fading state in Mamba can persist even after it stops carrying the information a
+        later query needs. The study traces information from writing through retrieval to explain
+        delayed-recall failures.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.16074.32968
+
+    - title: "Learning to Forget Attention: Memory Consolidation for Adaptive Compute Reduction"
+      coauthors:
+        - Sanjeda Akter
+      summary: >-
+        The model learns to store recurring attention results in its parameters and routes between
+        attention and cheaper computation. The study measures how attention use changes as those
+        patterns become familiar.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2602.12204
+
+    - title: "Quality-Diversity Stress Tests for Process Reward Models: What Archive Coverage Can and Cannot Certify"
+      coauthors:
+        - Fariya Afrin
+      summary: >-
+        The benchmark searches for different kinds of reasoning edits that earn high process rewards
+        despite turning correct answers into errors. It measures which behaviors the search covered
+        and what remains uncertain after a repair.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2608.08008
+
+    - title: "Task-Aware Spectral Pruning: A Mixture-of-Masks Framework for Efficient LLM Inference"
+      coauthors:
+        - Fariya Afrin
+      summary: >-
+        Different tasks can rely on different parts of a language model. The method tests whether
+        weight spectra predict task-specific sensitivity, then selects a pruning mask for each user
+        turn.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2609.29499
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.12858.56001
+
+    - title: "StepCOPS: Closed-Testing Lower-Tail Certificates for Language-Model Policy Selection"
+      coauthors:
+        - Joyanta Jyoti Mondal
+      summary: >-
+        When choosing a policy from many checkpoints or prompts, a good mean score can hide poor
+        outcomes. StepCOPS uses independent evaluation data to certify a lower-tail performance floor
+        for the selected policy.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2609.29549
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.11390.55363
+
+    - title: "Do LoRA Merge Diagnostics Score the Deployed Model?"
+      coauthors:
+        - Md Muzakker Hossain
+      summary: >-
+        A diagnostic used to choose a merged LoRA adapter may score a different update from the one
+        that ultimately runs. The paper traces the discrepancy through factor aggregation, curvature
+        estimation, and the final merge.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.26070.20801
+
+    - title: "Audit-Certified Conformal Routing for Reliable Hybrid Training"
+      coauthors:
+        - Sanjeda Akter
+      summary: >-
+        A model in hybrid training receives a reward update only when a calibrated interval supports
+        its direction. An independent audit estimates how often those selected updates point the wrong
+        way.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.12935.56483
+
+    - title: "Tight Online-to-PAC Conversion under Graph-Mixing Dependence"
+      coauthors:
+        - Sanjeda Akter
+      posted_as: "Online-to-Batch Learning under Geometric Dependence: Sharp Movement Costs and Lower Bounds"
+      summary: >-
+        Errors on a repeating stream can understate a learner’s population risk. The bound accounts
+        for how much the learner changes after each observation and how long that observation remains
+        informative.
+      links:
+        - source: ResearchGate
+          url: https://www.researchgate.net/doi/10.13140/RG.2.2.11624.43528
+
+- title: "Under Review at IEEE T-ITS"
+  label: "IEEE T-ITS · Under review"
+  papers:
+    - title: "Calibrated and Resource-Aware Super-Resolution for Reliable Driver Behavior Analysis"
+      coauthors:
+        - Sanjeda Akter
+        - Anuj Sharma
+      summary: >-
+        An adaptive super-resolution system chooses how to enhance low-resolution driver video and
+        checks for artifacts. It evaluates the reliability of confidence scores on events such as
+        drowsiness and phone use.
+      links:
+        - source: arXiv
+          url: https://arxiv.org/abs/2509.23535
