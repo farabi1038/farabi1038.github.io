@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Five preprints study what we can learn from incomplete observations. They cover forecasting a population from two surveys, finding parallel schedules in execution logs, selecting items when forecasts miss arrivals, and identifying signals shared by sensors whose recordings are unpaired. [Forecasting and optimization]({{ '/preliminary-work/' | relative_url }}#forecasting-and-optimization) · [Representation learning]({{ '/preliminary-work/' | relative_url }}#representation-learning)
+My **two solo-authored preprints** study how to forecast a population from two surveys and how to select items when forecasts miss arrivals. In three papers with Sanjeda Akter, we study how to find parallel schedules in execution logs and how to identify signals shared by sensors with unpaired recordings. [Forecasting and optimization]({{ '/preliminary-work/' | relative_url }}#forecasting-and-optimization){: .preprint-news-link} · [Representation learning]({{ '/preliminary-work/' | relative_url }}#representation-learning){: .preprint-news-link}

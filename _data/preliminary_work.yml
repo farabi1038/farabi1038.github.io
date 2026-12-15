@@ -2,6 +2,7 @@
   papers:
     - id: exact-minimax-design-for-forecasting-a-distribution-from-two-unpaired-snapshots
       title: "Exact Minimax Design for Forecasting a Distribution from Two Unpaired Snapshots"
+      solo: true
       summary: >-
         Even perfectly measured snapshots leave uncertainty about how a population changed between
         surveys. In three Gaussian models, that uncertainty and sampling noise determine the
@@ -23,6 +24,7 @@
 
     - id: which-forecast-errors-matter-for-online-submodular-maximization
       title: "Which Forecast Errors Matter for Online Submodular Maximization?"
+      solo: true
       summary: >-
         A forecast can predict almost every arrival and still miss the one item that matters.
         Giving each item a high enough chance of timely notice can improve selection quality even
@@ -58,6 +60,7 @@
   papers:
     - id: certified-state-carrying-quantum-natural-policy-gradients-for-average-reward
       title: "Certified State-Carrying Quantum Natural Policy Gradients for Average Reward"
+      solo: true
       summary: >-
         A quantum learner can certify and reuse its stationary state across small policy updates.
         The paper gives a step-size rule that guarantees enough overlap between successive states
@@ -67,6 +70,7 @@
 
     - id: the-cost-of-simulator-bias-in-quantum-assisted-bandits-and-mdps
       title: "The Cost of Simulator Bias in Quantum-Assisted Bandits and MDPs"
+      solo: true
       summary: >-
         A biased quantum simulator can favor the wrong action even after many queries. The paper
         quantifies when simulation reduces regret and shows how observations from the physical
@@ -78,6 +82,7 @@
   papers:
     - id: the-complexity-of-test-time-compute-in-quantum-erasure-decoding
       title: "The Complexity of Test-Time Compute in Quantum Erasure Decoding"
+      solo: true
       summary: >-
         When local decoding stalls, finding the fewest erased qubits to set aside so decoding can
         resume is NP-complete even for certain sparse codes. The paper also derives how often a
@@ -87,6 +92,7 @@
 
     - id: a-reproducible-erasure-and-cross-code-evaluation-extension-for-quantum-ldpc-decoders
       title: "A Reproducible Erasure and Cross-Code Evaluation Extension for Quantum LDPC Decoders"
+      solo: true
       summary: >-
         The benchmark compares decoders across code families and tests how much they rely on flags
         identifying lost qubits. Corrupting 1% of those flags increased observed failures on all

@@ -2,6 +2,7 @@
 layout: page
 permalink: /current-work/
 title: current work
+article_class: current-manuscripts
 description: Ongoing research and projects
 nav: true
 nav_order: 7
@@ -12,7 +13,7 @@ nav_order: 7
 **Applied Scientist II at Amazon** (January 2026 - Present)  
 Working on agentic bot systems.
 
-[Browse preliminary work and preprints]({{ '/preliminary-work/' | relative_url }}){: #preprints}
+[Browse preliminary work and preprints]({{ '/preliminary-work/' | relative_url }}){: #preprints .manuscript-link}
 
 ---
 
@@ -114,7 +115,7 @@ Posted as *Margin Certificates for Voting Classifiers under Mixing Dependence*. 
 
 **One-Step Accuracy Is Not Enough: Planning-Geometry-Preserving Compression of State-Space World Models** (with Adria Binte Habib)
 
-**Minimax Round Complexity of Distributed Offline Dynamic Programming: Discounted Locality, Bit–Radius Tradeoffs, and Gossip Baselines** (solo)\
+**Minimax Round Complexity of Distributed Offline Dynamic Programming: Discounted Locality, Bit–Radius Tradeoffs, and Gossip Baselines** <span class="solo-badge">Solo-authored</span>\
 [ResearchGate](https://www.researchgate.net/doi/10.13140/RG.2.2.28349.63209)
 
 **[The Cost of Separate Representation Learning under Partial Observability]({{ '/preliminary-work/' | relative_url }}#separate-representation-learning)** (with Sanjeda Akter)\

@@ -14,7 +14,11 @@ layout: default
     <p class="post-description">{{ page.description }}</p>
   </header>
 
-  <article>
+  <article
+    {% if page.article_class %}
+      class="{{ page.article_class | escape }}"
+    {% endif %}
+  >
     {{ content }}
   </article>
 
