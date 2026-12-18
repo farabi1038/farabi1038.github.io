@@ -12,7 +12,9 @@ body {
   h3,
   h4,
   h5,
-  h6 {
+  h6,
+  .publication-entry[id],
+  .current-manuscripts a[id] {
     scroll-margin-top: 66px;
   }
 }
@@ -33,7 +35,9 @@ body.fixed-top-nav {
     h3,
     h4,
     h5,
-    h6 {
+    h6,
+    .publication-entry[id],
+    .current-manuscripts a[id] {
       scroll-margin-top: 10px;
     }
   }

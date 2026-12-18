@@ -103,10 +103,10 @@
           {% endfor %}
         {%- endif -%}
 
-        {%- if forloop.length > 1 -%}
-          {% if forloop.first == false %},&nbsp;{% endif %}
+        {%- unless forloop.first -%}
+          {% if author_array_size > 2 %},{% endif %}&nbsp;
           {%- if forloop.last and author_array_limit == author_array_size %}and&nbsp;{% endif -%}
-        {% endif %}
+        {% endunless %}
         {%- if author_is_self -%}
           <em>
             {{- author.first }}
@@ -241,6 +241,9 @@
       {% endif %}
       {% if arxiv_url and arxiv_url != primary_url %}
         <a href="{{ arxiv_url }}" class="btn btn-sm z-depth-0">arXiv preprint</a>
+      {% endif %}
+      {% if entry.researchgate %}
+        <a href="{{ entry.researchgate | escape }}" class="btn btn-sm z-depth-0">ResearchGate preprint</a>
       {% endif %}
       {% if entry.bibtex_show %}
         <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>

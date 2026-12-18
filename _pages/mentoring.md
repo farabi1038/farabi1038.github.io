@@ -31,6 +31,7 @@ These are researchers I have worked with on projects, advised on technical quest
             <p class="text-muted small mb-2">M.S. Student, Computer Science · Iowa State University · 2025 – Present</p>
             <p class="mb-2">Research spanning LLMs, reinforcement learning, calibration, and conformal prediction.</p>
             <ul class="list-unstyled small mb-2 mentee-papers mentee-papers-columns">
+              <li><strong>ICLR 2027</strong> · <a href="{{ '/publications/' | relative_url }}#akter2027ranktransport">Statistical Rank Transport</a></li>
               <li><strong>EACL 2027 Findings:</strong> Benchmark Contamination Detectability · Selective Risk Certification · Calibrated Adaptation</li>
               <li><strong>NeurIPS 2026:</strong> Sparsifying Correlation Clustering · Coverage-Based PTQ Calibration · Range-Partition Entropy</li>
               <li><strong>EMNLP 2026:</strong> EST-PRM · Spectral DPO</li>

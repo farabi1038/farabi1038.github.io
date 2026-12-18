@@ -6,7 +6,7 @@
     "email": "ibnfarabishihab@gmail.com",
     "phone": "+1-347-571-4757",
     "url": "https://farabi1038.github.io",
-    "summary": "Ph.D. in Computer Science specializing in AI, Computer Vision, Large Language Models, and Transportation Systems. Experienced researcher and educator with publications in premier venues including NeurIPS, ICML, AAAI, ACL, CVPR, BMVC, EMNLP, EACL, ECAI, ITSC, and IEEE T-ITS. Expertise in quantum computing applications, reinforcement learning, and synthetic data generation.",
+    "summary": "Ph.D. in Computer Science specializing in AI, Computer Vision, Large Language Models, and Transportation Systems. Experienced researcher and educator with publications in premier venues including NeurIPS, ICML, ICLR, AAAI, ACL, CVPR, BMVC, EMNLP, EACL, ECAI, ITSC, and IEEE T-ITS. Expertise in quantum computing applications, reinforcement learning, and synthetic data generation.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -170,6 +170,13 @@
     }
   ],
   "publications": [
+    {
+      "name": "Statistical Rank Transport for Efficient Conformal Recalibration After Model Updates",
+      "publisher": "International Conference on Learning Representations (ICLR 2027)",
+      "releaseDate": "2027",
+      "url": "https://openreview.net/forum?id=gxTTerbmox",
+      "summary": "Accepted to the ICLR 2027 main conference, with Sanjeda Akter as first author."
+    },
     {
       "name": "Graph Dimensionality Reduction for Contextual Bandits: Structure-Specific Regret Bounds under Approximate Smoothness and Noisy Eigenspaces",
       "publisher": "AAAI 2027 Main Technical Track",

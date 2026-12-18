@@ -13,8 +13,8 @@ paper_cards: true
 <p class="publication-count">
   <strong>{% bibliography_count -f papers %} papers</strong> ·
   {% bibliography_count -f papers --query @*[publication_source] %} published versions ·
-  {% bibliography_count -f papers --query @*[conference_url] %} conference records ·
-  {% bibliography_count -f papers --query @*[publication_status=Accepted] %} awaiting a verified proceedings link
+  {% bibliography_count -f papers --query @*[conference_url,publication_source!~.] %} conference records ·
+  {% bibliography_count -f papers --query @*[publication_status=Accepted,conference_url!~.,publication_source!~.] %} awaiting a verified venue link
 </p>
 
 <nav class="paper-index paper-index--years" aria-label="Browse publications by year">

@@ -12,17 +12,6 @@
         - source: arXiv
           url: https://arxiv.org/abs/2609.32271
 
-    - title: "Statistical Rank Transport for Efficient Conformal Recalibration After Model Updates"
-      coauthors:
-        - Sanjeda Akter
-      summary: >-
-        After a model update, a small sample estimates how the ranks of old calibration scores have
-        shifted. Only the examples near the new cutoff need to be scored again to recover a valid
-        conformal threshold.
-      links:
-        - source: ResearchGate
-          url: https://www.researchgate.net/doi/10.13140/RG.2.2.35484.45445
-
     - title: "Uniform Ensembles under Dependence: Calibration and Protected Replacement"
       coauthors:
         - Sanjeda Akter

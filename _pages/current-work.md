@@ -48,7 +48,7 @@ Working on agentic bot systems.
 
 ## Upcoming Presentations
 
-- None
+- **ICLR 2027** invited us to present a main-conference poster on recalibrating prediction sets after a model update. [Paper details]({{ '/publications/' | relative_url }}#akter2027ranktransport){: #current-statistical-rank-transport-for-efficient-conformal-recalibration-after-model-updates .preprint-news-link}
 
 <script>
   // Move bookmarks from the former preprints section while keeping the venue links on this page.

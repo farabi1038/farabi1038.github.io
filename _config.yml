@@ -318,6 +318,7 @@ filtered_bibtex_keywords:
     preprint_title,
     publication_source,
     publication_status,
+    researchgate,
     selected,
     slides,
     supp,
