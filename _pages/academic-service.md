@@ -26,7 +26,7 @@ I contribute to the research community through area chair service and peer revie
       <div class="card-body text-center">
         <i class="fas fa-file-signature fa-2x text-info mb-3"></i>
         <h5 class="card-title">Conference Reviewer</h5>
-        <p class="card-text text-muted mb-0">17 venues and tracks</p>
+        <p class="card-text text-muted mb-0">18 venues and tracks</p>
       </div>
     </div>
   </div>
@@ -49,8 +49,9 @@ I contribute to the research community through area chair service and peer revie
 | ACL Rolling Review / EACL 2027 (August cycle)                             |                   2026 |
 | AAAI Conference on Artificial Intelligence                                |                   2027 |
 | Conference on Neural Information Processing Systems (NeurIPS)             |                   2026 |
-| International Conference on Machine Learning (ICML)                       |                   2026 |
-| IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)     |                   2026 |
+| International Conference on Machine Learning (ICML)                       |             2026, 2027 |
+| Conference on Parsimony and Learning (CPAL)                               |                   2027 |
+| IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)     |             2026, 2027 |
 | CVPR AI City Challenge Workshop                                           |                   2024 |
 | ICCV AI City Challenge Workshop                                           |                   2025 |
 | ECCV AI City Challenge Workshop                                           |                   2026 |
