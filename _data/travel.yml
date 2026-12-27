@@ -75,7 +75,7 @@ national_parks:
   - { name: Capitol Reef, states: [Utah], lat: 38.2, lon: -111.17, visited: false }
   - { name: Carlsbad Caverns, states: [New Mexico], lat: 32.17, lon: -104.44, visited: true }
   - { name: Channel Islands, states: [California], lat: 34.01, lon: -119.42, visited: false }
-  - { name: Chiricahua, states: [Arizona], lat: 32.02, lon: -109.35, visited: false }
+  - { name: Chiricahua, states: [Arizona], lat: 32.02, lon: -109.35, visited: true }
   - { name: Congaree, states: [South Carolina], lat: 33.78, lon: -80.78, visited: true }
   - { name: Crater Lake, states: [Oregon], lat: 42.94, lon: -122.1, visited: true }
   - { name: Cuyahoga Valley, states: [Ohio], lat: 41.24, lon: -81.55, visited: false }
@@ -115,13 +115,13 @@ national_parks:
   - { name: Pinnacles, states: [California], lat: 36.48, lon: -121.16, visited: true }
   - { name: Redwood, states: [California], lat: 41.3, lon: -124.0, visited: true }
   - { name: Rocky Mountain, states: [Colorado], lat: 40.4, lon: -105.58, visited: true }
-  - { name: Saguaro, states: [Arizona], lat: 32.25, lon: -110.5, visited: false }
+  - { name: Saguaro, states: [Arizona], lat: 32.25, lon: -110.5, visited: true }
   - { name: Sequoia, states: [California], lat: 36.43, lon: -118.68, visited: true }
   - { name: Shenandoah, states: [Virginia], lat: 38.53, lon: -78.35, visited: true }
   - { name: Theodore Roosevelt, states: [North Dakota], lat: 46.97, lon: -103.45, visited: false }
   - { name: Virgin Islands, states: [U.S. Virgin Islands], lat: 18.33, lon: -64.73, visited: false, territory: true }
   - { name: Voyageurs, states: [Minnesota], lat: 48.5, lon: -92.88, visited: false }
-  - { name: White Sands, states: [New Mexico], lat: 32.78, lon: -106.17, visited: false }
+  - { name: White Sands, states: [New Mexico], lat: 32.78, lon: -106.17, visited: true }
   - { name: Wind Cave, states: [South Dakota], lat: 43.57, lon: -103.48, visited: false }
   - { name: Wrangell–St. Elias, states: [Alaska], lat: 61.0, lon: -142.0, visited: false }
   - { name: Yellowstone, states: [Wyoming, Montana, Idaho], lat: 44.6, lon: -110.5, visited: true }
