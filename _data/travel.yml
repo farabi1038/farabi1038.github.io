@@ -90,7 +90,7 @@ national_parks:
   - { name: Grand Canyon, states: [Arizona], lat: 36.06, lon: -112.14, visited: true }
   - { name: Grand Teton, states: [Wyoming], lat: 43.73, lon: -110.8, visited: true }
   - { name: Great Basin, states: [Nevada], lat: 38.98, lon: -114.3, visited: false }
-  - { name: Great Sand Dunes, states: [Colorado], lat: 37.73, lon: -105.51, visited: false }
+  - { name: Great Sand Dunes, states: [Colorado], lat: 37.73, lon: -105.51, visited: true }
   - { name: Great Smoky Mountains, states: [North Carolina, Tennessee], lat: 35.68, lon: -83.53, visited: true }
   - { name: Guadalupe Mountains, states: [Texas], lat: 31.92, lon: -104.87, visited: true }
   - { name: Haleakalā, states: [Hawaii], lat: 20.72, lon: -156.17, visited: false }
@@ -106,7 +106,7 @@ national_parks:
   - { name: Lake Clark, states: [Alaska], lat: 60.97, lon: -153.42, visited: false }
   - { name: Lassen Volcanic, states: [California], lat: 40.49, lon: -121.51, visited: true }
   - { name: Mammoth Cave, states: [Kentucky], lat: 37.18, lon: -86.1, visited: true }
-  - { name: Mesa Verde, states: [Colorado], lat: 37.18, lon: -108.49, visited: false }
+  - { name: Mesa Verde, states: [Colorado], lat: 37.18, lon: -108.49, visited: true }
   - { name: Mount Rainier, states: [Washington], lat: 46.85, lon: -121.75, visited: true }
   - { name: New River Gorge, states: [West Virginia], lat: 38.07, lon: -81.08, visited: true }
   - { name: North Cascades, states: [Washington], lat: 48.7, lon: -121.2, visited: true }
