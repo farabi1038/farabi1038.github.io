@@ -316,6 +316,8 @@ filtered_bibtex_keywords:
     poster,
     preview,
     preprint_title,
+    press_label,
+    press_url,
     publication_source,
     publication_status,
     researchgate,

@@ -245,6 +245,9 @@
       {% if entry.researchgate %}
         <a href="{{ entry.researchgate | escape }}" class="btn btn-sm z-depth-0">ResearchGate preprint</a>
       {% endif %}
+      {% if entry.press_url %}
+        <a href="{{ entry.press_url | escape }}" class="btn btn-sm z-depth-0">{{ entry.press_label | default: 'Press coverage' | escape }}</a>
+      {% endif %}
       {% if entry.bibtex_show %}
         <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a>
       {% endif %}
