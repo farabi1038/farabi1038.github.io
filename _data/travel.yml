@@ -71,8 +71,8 @@ national_parks:
   - { name: Biscayne, states: [Florida], lat: 25.65, lon: -80.08, visited: true }
   - { name: Black Canyon of the Gunnison, states: [Colorado], lat: 38.57, lon: -107.72, visited: true }
   - { name: Bryce Canyon, states: [Utah], lat: 37.57, lon: -112.18, visited: true }
-  - { name: Canyonlands, states: [Utah], lat: 38.2, lon: -109.93, visited: false }
-  - { name: Capitol Reef, states: [Utah], lat: 38.2, lon: -111.17, visited: false }
+  - { name: Canyonlands, states: [Utah], lat: 38.2, lon: -109.93, visited: true }
+  - { name: Capitol Reef, states: [Utah], lat: 38.2, lon: -111.17, visited: true }
   - { name: Carlsbad Caverns, states: [New Mexico], lat: 32.17, lon: -104.44, visited: true }
   - { name: Channel Islands, states: [California], lat: 34.01, lon: -119.42, visited: false }
   - { name: Chiricahua, states: [Arizona], lat: 32.02, lon: -109.35, visited: true }
